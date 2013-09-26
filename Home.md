@@ -1,3 +1,3 @@
 The Purchase Order Processing System (POPS) is a web-based application designed to interface with _MYOB Exo_ to produce and track purchase orders throughout the approval process, culminating in the production of creditor invoices in the _Exo_ database.
 
-Although technically a public project, POPS is being developed for a specific Not-For-Profit organisation and is unlikely to be useful in other environments.  However, any 
+Although technically a public project, POPS is being developed for a specific Not-For-Profit organisation and is unlikely to be useful in other environments.  However, if any of the code is useful to anyone, feel free to use it!
