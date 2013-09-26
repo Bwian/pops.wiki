@@ -6,7 +6,7 @@ The title is a short description which uniquely identifies the story.
 
 #### Card
 Originally, user stories were written on index cards and ceremonially burnt at the end of the development cycle!
-* change _role_ to one of user, manager, accounts officer or administrator
+* change _role_ to one of the [actors](Actors-for-User-Stories) - user, manager, accounts officer or administrator
 * change _goal/desire_ to describe the functionality required
 * change _benefit_ to describe the benefit implementing the _goal_ could have.  This is not always necessary but can be useful in clarifying the user's intent.
 * replace the _x_ in _../issues/x_ with the issue number.  This links
