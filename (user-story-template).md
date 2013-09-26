@@ -3,7 +3,7 @@ Copy the following section and paste it into the body of a new User Story wiki p
 * change _role_ to one of user, manager, accounts officer, administrator
 * change _goal/desire_ to describe the functionality required
 * change _benefit_ to describe the benefit implementing the _goal_ could have.  This is not always necessary but can be useful in clarifying the user's intent.
-#### Description    
+#### Conversation    
 
 The following section needs to be copied:
     
@@ -11,3 +11,5 @@ The following section needs to be copied:
     **As a <role>, I want <goal/desire> so that <benefit>**
     
     #### Conversation 
+
+    #### Confirmation
