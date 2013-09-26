@@ -22,6 +22,6 @@ Copy the following section and paste it into the body of a new User Story wiki p
     This user story is implemented under [this issue.](../issues/x)
     
     #### Conversation
-     
+    _Replace this text with implementation notes_ 
 
     #### Confirmation
