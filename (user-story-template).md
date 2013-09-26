@@ -4,6 +4,7 @@ Copy the following section and paste it into the body of a new User Story wiki p
 * the
 * same    
 
+The following section needs to be copied:
     
     **As a user|manager|accounts officer|administrator **
  
