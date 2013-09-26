@@ -2,4 +2,4 @@ The Purchase Order Processing System (POPS) is a web-based application designed 
 
 Although technically a public project, POPS is being developed for a specific Not-For-Profit organisation and is unlikely to be useful in other contexts.  However, if any of the code is useful to anyone, feel free to use it!
 
-This wiki is being used to collate user stories for the project and is consequently only editable by collaborators.
+This wiki is being used to collate user stories for the project and is consequently only editable by collaborators.  User story pages are linked to issues with the same title.
