@@ -30,6 +30,6 @@ Copy the following section and paste it into the body of a new User Story wiki p
     #### Confirmation
     _Replace this text with descriptions of workflows for testing_
 
-Copy the following section and paste it into the issue used to track implementation of this user story, replacing "User Story" with the page title.  Note that in the path, spaces must be replaced with dashes.
+Copy the following section and paste it into the issue used to track implementation of this user story, replacing "User Story" with the page title.  Note that in the wiki path, spaces must be replaced with dashes.
 
     [User Story wiki page](../wiki/User-Story)
