@@ -3,6 +3,7 @@ Copy the following section and paste it into the body of a new User Story wiki p
 * of
 * the
 * same    
+
     
     **As a user|manager|accounts officer|administrator **
  
