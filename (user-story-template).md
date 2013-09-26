@@ -25,3 +25,4 @@ Copy the following section and paste it into the body of a new User Story wiki p
     _Replace this text with implementation notes_ 
 
     #### Confirmation
+    _Replace this text with descriptions of workflows for testing_
