@@ -5,7 +5,7 @@ Once copied into a new wiki page, the following changes need to be made:
 The title is a short description which uniquely identifies the story.
 
 #### Card
-Originally, user stories were written on index cards and ceremonially burnt at the end of the development cycle!  They are simple, one-line descriptions which usually take the form "As a _role_, I want _goal/desire_ so that _benefit_."
+Originally, user stories were written on index cards and ceremonially burnt at the end of the development cycle!  They are simple, one-line descriptions which usually take the form "As a _role_, I want _goal/desire_ so that _benefit_."  e.g. As a user I want to search for patients using their Medicare number so that I don’t have to look through a large list of names.
 * change _role_ to one of the [actors](Actors-for-User-Stories) - user, manager, accounts officer or administrator
 * change _goal/desire_ to describe the functionality required
 * change _benefit_ to describe the benefit implementing the _goal_ could have.  This section is not always necessary but can be useful in clarifying the user's intent.
