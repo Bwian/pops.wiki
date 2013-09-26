@@ -2,11 +2,11 @@ User Stories are used in agile software development methodologies to capture use
 
 Once copied into a new wiki page, the following changes need to be made:
 #### Title
-The title is a short description which must uniquely identify the story.
+The title is a short description which uniquely identifies the story.
 
 #### Card
 Originally, user stories were written on index cards and ceremonially burnt at the end of the development cycle!
-* change _role_ to one of user, manager, accounts officer, administrator
+* change _role_ to one of user, manager, accounts officer or administrator
 * change _goal/desire_ to describe the functionality required
 * change _benefit_ to describe the benefit implementing the _goal_ could have.  This is not always necessary but can be useful in clarifying the user's intent.
 * replace the _x_ in _../issues/x_ with the issue number.  This links
