@@ -1,4 +1,4 @@
-User Stories are used in agile software development methodologies to capture user requirements in a simple, concise fashion.  The template below is used as the basis of user stories which describe the functionality of the system being developed.  
+User Stories are used in agile software development methodologies to capture user requirements in a simple, concise fashion.  The template below is used as the basis of user stories which describe the functionality of the system being developed.  Each "user story" wiki page should be linked to the issue which tracks its implementation.  
 
 Once copied into a new wiki page, the following changes need to be made:
 #### Title
