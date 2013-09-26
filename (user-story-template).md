@@ -12,7 +12,7 @@ Originally, user stories were written on index cards and ceremonially burnt at t
 * replace the _x_ in _../issues/x_ with the issue number.  This links
 
 #### Conversation    
-The one-line user story on the card is intended as a reminder for the developer to have a conversation with the user about how the story should be implemented.  Record any implementation notes arising from this conversation in this section.  Be careful that the story doesn't get too big - it should follow the INVEST model and be Independent, Negotiable, Valuable, Estimable, Small, and Testable.  Have a look at [this blog entry](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/) for suggestions on splitting user stories.    
+The one-line user story on the card is intended as a reminder for the developer to have a conversation with the user about how the story should be implemented.  Record any implementation notes arising from this conversation in this section.  Be careful that the story doesn't get too big - it should be Independent, Negotiable, Valuable, Estimable, Small, and Testable.  Have a look at [this blog entry](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/) for suggestions on splitting user stories.    
 
 Copy the following section and paste it into the body of a new User Story wiki page.
     
