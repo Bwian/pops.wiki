@@ -1,5 +1,6 @@
 #### Card
 **As a user, I want to display purchase orders so that I can see what's going on**
+
 This user story is implemented under [this issue.](../issues/2)
 
 #### Conversation
