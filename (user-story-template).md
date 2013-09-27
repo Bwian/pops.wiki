@@ -12,7 +12,7 @@ Originally, user stories were written on index cards and ceremonially burnt at t
 * replace the _x_ in _../issues/x_ with the issue number.  This links the user story to the issue which tracks its implementation.
 
 #### Conversation    
-The one-line user story on the card is intended as a reminder for the developer to have a conversation with the user about how the story should be implemented.  Record any implementation notes arising from this conversation in this section.  Be careful that the story doesn't get too big - it should be Independent, Negotiable, Valuable, Estimable, Small, and Testable.  [This blog entry](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/) has some useful suggestions for splitting user stories.    
+The one-line user story on the card is intended as a reminder for the developer to have a conversation with the user about how the story should be implemented.  Record any implementation notes arising from this conversation in this section.  Be careful that the story doesn't get too big - ideally it should be Independent, Negotiable, Valuable, Estimable, Small, and Testable.  [This blog entry](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/) has some useful suggestions for splitting user stories.    
 
 #### Confirmation
 This section describes the workflow to be used in testing this story's implementation from the point of view of the story's actor.    
