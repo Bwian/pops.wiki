@@ -17,6 +17,8 @@ The one-line user story on the card is intended as a reminder for the developer 
 #### Confirmation
 This section describes the workflow to be used in testing this story's implementation from the point of view of the story's actor.    
 
+***
+
 Copy the following section and paste it into the body of a new User Story wiki page.
     
     #### Card
