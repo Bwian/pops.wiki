@@ -3,6 +3,11 @@
 
 This user story is implemented under issue [List Purchase Orders](../issues/3)
 
+Related User Stories:
+* [List Purchase Orders for User](../wiki/List-Purchase-Orders-for-User)
+* [List Purchase Orders for Manager](../wiki/List-Purchase-Orders-for-Manager)
+* [List Purchase Orders for Accounts Officer](../wiki/List-Purchase-Orders-for-Accounts-Officer)
+
 #### Conversation
 The purchase order list should contain the following information:
 * [TODO]
