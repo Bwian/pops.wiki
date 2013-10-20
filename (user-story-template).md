@@ -27,7 +27,7 @@ Copy the following section and paste it into the body of a new User Story wiki p
     This user story is implemented under [this issue.](../issues/x)
     
     Related User Stories:
-    * [User Story wiki page](../wiki/User-Story) - remove if not needed 
+    * [User Story](../wiki/User-Story) - remove if not needed 
     
     #### Conversation
     Replace this text with implementation notes 
