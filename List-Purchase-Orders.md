@@ -1,7 +1,7 @@
 #### Card
 **As any [actor](Actors-for-User-Stories), I want to list purchase orders so that I can check on their status**
 
-This user story is implemented under issue [List Purchase Orders](../issues/3)
+This user story is implemented under [this issue.](../issues/3)
 
 Related User Stories:
 * [List Purchase Orders for User](../wiki/List-Purchase-Orders-for-User)
