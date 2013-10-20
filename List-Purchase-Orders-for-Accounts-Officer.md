@@ -1,7 +1,7 @@
 #### Card
 **As an Accounts Officer, I want to be able to list purchase orders so that I can process them**
 
-This user story is implemented under [List Purchase Orders for Accounts Officer.](../issues/6)
+This user story is implemented under [this issue.](../issues/6)
 
 Related User Stories:
 * [List Purchase Orders](../wiki/List-Purchase-Orders)
