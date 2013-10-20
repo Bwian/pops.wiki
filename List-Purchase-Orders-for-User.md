@@ -10,7 +10,7 @@ Related User Stories:
 Replace this text with implementation notes 
 
 #### Questions
-1. _Can the user only see his/her POs?_  And this is the answer
+1. _Can the user only see his/her POs?_  Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
