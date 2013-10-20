@@ -33,7 +33,7 @@ Copy the following section and paste it into the body of a new User Story wiki p
     Replace this text with implementation notes 
     
     #### Questions
-    1. _This is the question?_  And this is the answer
+    1. _This is the question?_  Answer here ...
 
     #### Confirmation
     Replace this text with descriptions of workflows for testing
