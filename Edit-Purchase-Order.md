@@ -5,7 +5,7 @@ This user story is implemented under [this issue.](../issues/8)
 
 
 #### Conversation
-POs are edited on the same form as they are [created](Create-New-Purchase-Order).
+POs are edited on the same form as they are [created](Create-New-Purchase-Order).  The following restrictions apply:
 * _User_ - Can only change POs created by them which are still in Draft mode
 * _Manager_ - Can only change POs created by them which are still in Draft or POs Submitted to them for Approval 
 * _Accounts Officer_ - Can only change POs which have been Approved  
