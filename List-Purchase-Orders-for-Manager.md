@@ -1,7 +1,7 @@
 #### Card
 **As a manager, I want to be able to list purchase orders so that I can approve them**
 
-This user story is implemented under [List Purchase Orders for Manager.](../issues/5)
+This user story is implemented under [this issue.](../issues/5)
 
 Related User Stories:
 * [List Purchase Orders](../wiki/List-Purchase-Orders)
