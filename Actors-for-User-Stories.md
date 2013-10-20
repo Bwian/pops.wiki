@@ -4,4 +4,4 @@ POPS requires the following actors:
 * **Accounts Officer** - reviews and processes approved purchase orders 
 * **Administrator** - System admin functions including user administration
 
-This user story is implemented under [Actors for User Stories.](../issues/1)
+This user story is implemented under [this issue.](../issues/1)
