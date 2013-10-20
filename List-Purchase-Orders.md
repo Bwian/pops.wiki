@@ -1,5 +1,5 @@
 #### Card
-**As any user, I want to list purchase orders so that I can check on their status**
+**As any [actor](Actors-for-User-Stories), I want to list purchase orders so that I can check on their status**
 
 This user story is implemented under issue [List Purchase Orders](../issues/3)
 
