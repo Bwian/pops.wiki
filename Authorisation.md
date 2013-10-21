@@ -5,6 +5,7 @@ This user story is implemented under [this issue.](../issues/12)
 
 Related User Stories:
 * [Edit Purchase Order](../wiki/Edit-Purchase-Order) 
+* [Authentication](../wiki/Authentication) 
 
 #### Conversation
 A user's role determines some of the operations (s)he can perform:
