@@ -1,0 +1,16 @@
+#### Card
+**As an Administrator, I want to deny access to unauthorised users so that the purchase order data is secure.**
+
+This user story is implemented under [this issue.](../issues/13)
+
+Related User Stories:
+* [Authorisation](../wiki/Authorisation) 
+
+#### Conversation
+Initially use basic authentication setup with login and encrypted password or possible open-source solutions.
+
+#### Questions
+1. _Is the existing intranet secured by login and password?  If so, would it be better to try to hook into this for authentication purposes so that the user doesn't have to log in twice?_  Answer here ...
+
+#### Confirmation
+Replace this text with descriptions of workflows for testing
