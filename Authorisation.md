@@ -1,13 +1,25 @@
 #### Card
-**As an Administrator, I want to restrict functionality by role so that only authorised staff can perform certain functions**
+**As an Administrator, I want to restrict functionality by role so that only authorised staff can perform certain operations**
 
 This user story is implemented under [this issue.](../issues/12)
 
+Related User Stories:
+* [Edit Purchase Order](../wiki/Edit-Purchase-Order) 
+
 #### Conversation
-Replace this text with implementation notes 
+A user's role determines some of the operations (s)he can perform:
+* restrictions on changing a purchase order are documented [here.](../wiki/Edit-Purchase-Order)
+* restrictions on the ability to change the state of a PO are documented below
+
+State changes:
+* a _user_ can only change state from Draft to Submitted
+* only a _manager_ can change state from Submitted to Approved
+* only an _accounts officer_ can change state from Approved to Processed
+
+TODO: add other state changes once questions on other process stories are answered.  
 
 #### Questions
-1. _This is the question?_  Answer here ...
+1. _Can a user have multiple roles or are they implicit in the hierarchy?_  Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
