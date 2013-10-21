@@ -20,7 +20,6 @@ TODO: add other state changes once questions on other process stories are answer
 
 #### Questions
 1. _Can a user have multiple roles or are they implicit in the hierarchy?_  Answer here ...
-2. _
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
