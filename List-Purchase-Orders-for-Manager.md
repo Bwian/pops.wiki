@@ -10,8 +10,10 @@ Related User Stories:
 Replace this text with implementation notes 
 
 #### Questions
-1. _Does the manager need to be able to filter the list by status?_  I don't think that it should be necessary to filter by status as each person should only have their own draft, submitted, approved or to approve. These should be sorted by default as pending draft, Yes it would be good to be able to filter by status and also sort by any column and search for a term in any field. It would also be good to be able to hide processed orders by default with the option to "show processed orders".
-2. _Does the manager need to be able to filter the list by user?_ 
+1. _Does the manager need to be able to filter the list by status?_  I think that a separate page or tab should be used to separate the manager's own purchase orders from those submitted to the manager for approval. On the approval page it could filter by status including combinations such as "Submitted and Approved", "All", "Processed Only" and to be able to sort by any field and filter by search terms.
+2. _Does the manager need to be able to filter the list by user?_ I don't think this is necessary as long as it is possible to search and sort by any column.
+
+One way I have seen this done is to have a search box above each column and an option to sort asc or desc on that column. This allows for searching on one field or multiple fields to narrow down the search. It would be good if we could get tricky enough to include parameters such as >100 and <200 in the search box.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
