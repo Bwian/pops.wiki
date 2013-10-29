@@ -10,7 +10,7 @@ Related User Stories:
 
 #### Conversation
 The purchase order list should contain the following information:
-* [TODO]
+* [TODO] I think that we should have separate screens for the functions of Submit / Approve / Review. These could be separate tabs showing only orders that have been created by the user under "Submit" and only orders that have been referred for approval under "approve" and only approved orders under "Review. Each tab could have an indicator of how many are submitted but not approved
 
 Purchase orders must be in one of the following statuses:
 * _Draft_ - saved but not submitted
@@ -21,7 +21,7 @@ Purchase orders must be in one of the following statuses:
 #### Questions
 1. _What information is required on each line? Order No; Invoice No, Supplier, Amount, Creator/Authoriser, Status
 2. _Is different information required depending on the Actor? Yes, Creator list would need to show Authoriser and not creator, Authoriser list would need to show Creator and not authoriser, Reviewer list would need to show Creator (maybe).
-3. _Is there another status between Approved and Processed?  Would the Accounts Officer want to put a PO on hold while investigating a problem or would it just be left as Approved? Leaving as approved should be ok with the ability to add notes to the order to show any reason for delay or followup. 
+3. _Is there another status between Approved and Processed?  We need to include a workflow for orders to be rejected maybe because the manager does not approve or the approval was invalid (ie personal expenditure). This may just need an ability to add notes and demote it to its previous status for editing and resubmission. 
 4. _Is there another status after Processed (e.g. Complete) or is this the end point? Once processed it will be sent to the accounting system so no further changes should be allowed.
 
 #### Confirmation
