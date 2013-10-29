@@ -6,20 +6,33 @@ This user story is implemented under [this issue.](../issues/7)
 #### Conversation
 The purchase order consists of the following information:
 ##### Header
-* 
+->Invoice Date: TRANSDATE [Date/Time]. Can be blank for order. May need separate PODATE
+**Payment Due: DUEDATE [Date/Time]. Calculated from Supplier file plus invoice date
+*Account: ACCNO [Number,Long Integer]. From list of suppliers
+->Invoice No: INVNO [Text,20]. Can be blank for order. Required for processing.
+->Reference: REF1 [Text,20]. Optional. Used for additional invoice references.
+#Order No: ORDERNO. Auto generated.
+**Supplier Name: NAME [Text,30]. Usually imported based on supplier account. May need to override and use a Miscellaneous Account Number if staff can not find the Supplier in the list.
 
 ##### Line item
-*  
+*Program: BRANCHNO [Number,Long Integer]. From list.
+*Account: GLACCNO [Number,Long Integer]. From list.
+**DESCRIPTION [Text,40]. Description of line item. Can default to Account description.
+->QUANTITY [Number,Double]. Optional, may save space to ignore this and treat as 1.
+->UNITPRICE [Number,Double]. Optional, may save space to ignore this and make same as Total.
+->SUBTOTAL [Number,Double]. Ex GST line amount.
+**TAXTOTAL [Number,Double]. Calculated based on tax rate selection. Needs to be overrideable.
+*TAXRATE_NO [Number,Long Integer]. From list ie 10% GST, GST Free etc.
 
 Once entered, the information can be saved as a Draft or Submitted for approval.
  
 #### Questions
 1. _What information is required to create a new PO?  Please supply field names and datatypes for header and line items in the Conversation section_
-2. _What fields will be filled with information from Exo?_  Answer here ...
-3. _For each field, is the key or description information (or both) stored for later transfer to Exo?_  Answer here ...
-4. _Does the information looked up from Exo change frequently?  (if it doesn't change often then caching the lookup info might be a better option than reading it on the fly)_  Answer here ...
-5. _What do we do if some information is not already stored in Exo?  (e.g. new supplier)_  Answer here ...
-6. _Is the Accounts Officer allowed to create Purchase Orders?_  Answer here ... 
+2. _What fields will be filled with information from Exo?_  See above. * if selected from Exo. ** Selected from Exo but sometimes overridden. -> Entered by user.
+3. _For each field, is the key or description information (or both) stored for later transfer to Exo?_  All fields above will be stored for transfer to Exo. I have left out other fields that Exo may require but which can be worked out from this information.
+4. _Does the information looked up from Exo change frequently?  (if it doesn't change often then caching the lookup info might be a better option than reading it on the fly)_  It doesn't change very often but it may need an option if the Accounts Officer notices that a new supplier is needed and adds it to Exo to refresh the cache.
+5. _What do we do if some information is not already stored in Exo? (e.g. new supplier)_  Next to the ACCNO field we may need a "New Supplier" button which will default to #0 Miscellaneous Supplier and leave the Account Name field blank. The Accounts Officer will then need to decide whether to add a new supplier or leave as Miscellanous for a one-off payment.
+6. _Is the Accounts Officer allowed to create Purchase Orders?_  The Accounts Officer is allowed to create Purchase Orders ie for personal reimbursement and will need a manager to authorise before being able to process for payment.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
