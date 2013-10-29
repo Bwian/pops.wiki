@@ -11,10 +11,10 @@ POs are edited on the same form as they are [created](Create-New-Purchase-Order)
 * _Accounts Officer_ - Can only change POs which have been Approved  
 
 #### Questions
-1. _Will a manager need to be able to set the status back to Draft to return the PO to the originating user?_  Answer here ...
-2. _Should changes to the PO be tracked?  When?  How?_  Answer here ...
-3. _If the PO is changed by someone other than the user who created it, should the original user and/or manager be notified?_  Answer here ...
-4. _What risks are there if the Accounts Officer changes an Approved PO which has already been printed?_  Answer here ...
+1. _Will a manager need to be able to set the status back to Draft to return the PO to the originating user?_  Yes. This would also need to be flagged as returned in case the user thinks it is something else and allow for a notes section to say why the manager returned it.
+2. _Should changes to the PO be tracked?  When?  How?_  Yes. Any field that is changed should record the original value and the updated value once recorded.
+3. _If the PO is changed by someone other than the user who created it, should the original user and/or manager be notified?_  Ideally yes, others in the workflow should be notified of any changes.
+4. _What risks are there if the Accounts Officer changes an Approved PO which has already been printed?_  There is an insignificant risk to changing date, coding or description. The Accounts Officer often has to change coding because users don't always realise that there is a more appropriate code to use. There is a risk in increasing the amount because the manager has approved up to a certain value in their budget and may not realise that the final cost was higher than expected or that their staff have added unauthorised purchases if the accounts officer increases the value without authorisation. Maybe a purchase order should revert to the manager for approval and processing disabled if the total has increased more than 10% over the approved value. 
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
