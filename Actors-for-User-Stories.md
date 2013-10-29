@@ -1,9 +1,7 @@
 POPS requires the following actors:
-* **User** - creates and submits purchase orders for approval
-* **Manager** - (or coordinator) approves submitted purchase orders
-* **Accounts Officer** - reviews and processes approved purchase orders 
-* **Administrator** - System admin functions including user administration
-* **Finance Manager** - needed?
-* **Auditor** - needed?
+* **User** - (All Staff) Creates and submits purchase orders for approval.
+* **Approver** - (Manager or Coordinator) Edits and approves submitted purchase orders. Can also act as a user to create and submit purchase orders and approve the same unless for personal expenditure.
+* **Reviewer** - (ie Accounts Staff) Reviews, edits and processes approved purchase orders. Can also act as a user and maybe an approver (ie Finance Manager) but can not both approve and review the same order.
+* **Administrator** - System admin functions including user administration and report printing.
 
 This user story is implemented under [this issue.](../issues/1)
