@@ -10,7 +10,7 @@ Related User Stories:
 Initially use basic authentication setup with login and encrypted password or possible open-source solutions.
 
 #### Questions
-1. _Is the existing intranet secured by login and password?  If so, would it be better to try to hook into this for authentication purposes so that the user doesn't have to log in twice?_  Answer here ...
+1. _Is the existing intranet secured by login and password?  If so, would it be better to try to hook into this for authentication purposes so that the user doesn't have to log in twice?_  Yes, the intranet retrieves user data from Microsoft Active Directory. It would be good to use this for authentication as long as managers are reminded to keep their computers secure and lock their screens when away from their desk.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
