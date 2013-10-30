@@ -19,10 +19,10 @@ Purchase orders must be in one of the following statuses:
 * _Processed_ - in the accounts system ready for payment.
 
 #### Questions
-1. _What information is required on each line? Order No; Invoice No, Supplier, Amount, Creator/Authoriser, Status
-2. _Is different information required depending on the Actor? Yes, Creator list would need to show Authoriser and not creator, Authoriser list would need to show Creator and not authoriser, Reviewer list would need to show Creator (maybe).
-3. _Is there another status between Approved and Processed?  We need to include a workflow for orders to be rejected maybe because the manager does not approve or the approval was invalid (ie personal expenditure). This may just need an ability to add notes and demote it to its previous status for editing and resubmission. 
-4. _Is there another status after Processed (e.g. Complete) or is this the end point? Once processed it will be sent to the accounting system so no further changes should be allowed.
+1. _What information is required on each line?_ Order No; Invoice No, Supplier, Amount, Creator/Authoriser, Status
+2. _Is different information required depending on the Actor?_ Yes, Creator list would need to show Authoriser and not creator, Authoriser list would need to show Creator and not authoriser, Reviewer list would need to show Creator (maybe).
+3. _Is there another status between Approved and Processed?_  We need to include a workflow for orders to be rejected maybe because the manager does not approve or the approval was invalid (ie personal expenditure). This may just need an ability to add notes and demote it to its previous status for editing and resubmission. 
+4. _Is there another status after Processed (e.g. Complete) or is this the end point?_ Once processed it will be sent to the accounting system so no further changes should be allowed.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
