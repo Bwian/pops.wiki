@@ -5,3 +5,6 @@ POPS requires the following actors:
 * **Administrator** - System admin functions including user administration and report printing.
 
 This user story is implemented under [this issue.](../issues/1)
+
+#### Questions
+1. _Will the auditors need access?_ Answer here ...
