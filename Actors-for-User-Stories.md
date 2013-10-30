@@ -7,5 +7,5 @@ POPS requires the following actors:
 This user story is implemented under [this issue.](../issues/1)
 
 #### Questions
-1. _Will the auditors need access?_ Answer here ...
-2. _Do you want to change **User** to **Submitter** in line with the generalisation of the other roles?_ Answer here ...
+1. _Will the auditors need access?_ I think that an Accounts Officer login would be ok for the auditors to review any processed purchase orders and confirm authorisation.
+2. _Do you want to change **User** to **Submitter** in line with the generalisation of the other roles?_ I have played with the names a bit and have not settled on my final answer. What about Creator, Approver, Processor (for User, Manager, Accounts Officer)? It would be good to bring all documents into line with a common nomenclature if we agree on one. "Submitter" doesn't exactly define the role.
