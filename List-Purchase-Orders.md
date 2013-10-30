@@ -19,6 +19,7 @@ The purchase order list should contain the following information:
 * Date created 
 
 [AS] I think that we should have separate screens for the functions of Submit / Approve / Review. These could be separate tabs showing only orders that have been created by the user under "Submit" and only orders that have been referred for approval under "approve" and only approved orders under "Review. Each tab could have an indicator of how many are submitted but not approved.
+
 [BC] I think you actually mean screens for different statuses. Let's move this to a different story at some point and get the basic functionality happening first.  You might find that there's no need for it - how many POs will a particular user or even a manager have active at any one time?
 
 Purchase orders must be in one of the following statuses:
