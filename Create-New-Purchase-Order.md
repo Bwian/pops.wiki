@@ -33,8 +33,8 @@ Once entered, the information can be saved as a Draft or Submitted for approval.
 4. _Does the information looked up from Exo change frequently?  (if it doesn't change often then caching the lookup info might be a better option than reading it on the fly)_  It doesn't change very often but it may need an option if the Accounts Officer notices that a new supplier is needed and adds it to Exo to refresh the cache.
 5. _What do we do if some information is not already stored in Exo? (e.g. new supplier)_  Next to the ACCNO field we may need a "New Supplier" button which will default to #0 Miscellaneous Supplier and leave the Account Name field blank. The Accounts Officer will then need to decide whether to add a new supplier or leave as Miscellanous for a one-off payment.
 6. _Is the Accounts Officer allowed to create Purchase Orders?_  The Accounts Officer is allowed to create Purchase Orders ie for personal reimbursement and will need a manager to authorise before being able to process for payment.
-7. _To avoid confusion with the lineitem account, can we change Account in the header to Supplier?_  Answer here ...
-8. _Where does TAXRATE-NO come from? Need a copy of the relevant Exo table._ Answer here ...
+7. _To avoid confusion with the lineitem account, can we change Account in the header to Supplier?_  Yes
+8. _Where does TAXRATE-NO come from?_ dbo-TAX-RATES table emailed
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
