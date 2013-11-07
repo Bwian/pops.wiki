@@ -1,14 +1,13 @@
 #### Card
-**As any user, I want to edit Purchase Orders so that they can be corrected or completed**
+**As any user I want to edit Purchase Orders so that they can be corrected or completed**
 
 This user story is implemented under [this issue.](../issues/8)
 
-
 #### Conversation
 POs are edited on the same form as they are [created](Create-New-Purchase-Order).  The following restrictions apply:
-* _User_ - Can only change POs created by them which are still in Draft mode
-* _Manager_ - Can only change POs created by them which are still in Draft or POs Submitted to them for Approval 
-* _Accounts Officer_ - Can only change POs which have been Approved  
+* _Creator_ - Can only change POs created by them which are still in Draft mode
+* _Approver_ - Can only change POs created by them which are still in Draft or POs Submitted to them for Approval 
+* _Processor_ - Can only change POs which have been Approved  
 
 #### Questions
 1. _Will a manager need to be able to set the status back to Draft to return the PO to the originating user?_  Yes. This would also need to be flagged as returned in case the user thinks it is something else and allow for a notes section to say why the manager returned it.
