@@ -22,7 +22,7 @@ This section describes the workflow to be used in testing this story's implement
 Copy the following section and paste it into the body of a new User Story wiki page.
     
     #### Card
-    **As a <role>, I want <goal/desire> so that <benefit>**
+    **As a <role> I want <goal/desire> so that <benefit>**
 
     This user story is implemented under [this issue.](../issues/x)
     
