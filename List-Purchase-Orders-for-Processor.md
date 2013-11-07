@@ -1,5 +1,5 @@
 #### Card
-**As an Accounts Officer, I want to be able to list purchase orders so that I can process them**
+**As a processor I want to be able to list purchase orders so that I can process them**
 
 This user story is implemented under [this issue.](../issues/6)
 
