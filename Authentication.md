@@ -1,5 +1,5 @@
 #### Card
-**As an Administrator, I want to deny access to unauthorised users so that the purchase order data is secure.**
+**As an Administrator I want to deny access to unauthorised users so that the purchase order data is secure.**
 
 This user story is implemented under [this issue.](../issues/13)
 
