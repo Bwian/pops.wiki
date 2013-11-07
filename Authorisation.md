@@ -1,5 +1,5 @@
 #### Card
-**As an Administrator, I want to restrict functionality by role so that only authorised staff can perform certain operations**
+**As an Administrator I want to restrict functionality by role so that only authorised staff can perform certain operations**
 
 This user story is implemented under [this issue.](../issues/12)
 
