@@ -1,5 +1,5 @@
 #### Card
-**As a user, I want to create purchase orders**
+**As a creator I want to create new purchase orders**
 
 This user story is implemented under [this issue.](../issues/7)
 
@@ -8,20 +8,22 @@ The purchase order consists of the following information:
 ##### Header
 * Invoice Date: TRANSDATE [Date/Time]. Can be blank for order. May need separate PODATE
 * Payment Due: DUEDATE [Date/Time]. Default calculated from Exo Supplier file plus invoice date
-* Account: ACCNO [Number,Long Integer]. From Exo list of suppliers
+* Supplier: ACCNO [Number,Long Integer]. From Exo list of suppliers
+* Supplier Name: NAME [Text,30]. Usually imported from Exo based on supplier account. May need to override and use a Miscellaneous Account Number if staff can not find the Supplier in the list.
 * Invoice No: INVNO [Text,20]. Can be blank for order. Required for processing.
 * Reference: REF1 [Text,20]. Optional. Used for additional invoice references.
 * Order No: ORDERNO. Auto generated - no override
-* Supplier Name: NAME [Text,30]. Usually imported from Exo based on supplier account. May need to override and use a Miscellaneous Account Number if staff can not find the Supplier in the list.
+* Creation date
+* Creator
 
 ##### Line item
 * Program: BRANCHNO [Number,Long Integer]. From Exo list.
 * Account: GLACCNO [Number,Long Integer]. From Exo list.
-* DESCRIPTION [Text,40]. Description of line item. Can default to Account description.
-* QUANTITY [Number,Double]. Optional, may save space to ignore this and treat as 1.
-* UNITPRICE [Number,Double]. Optional, may save space to ignore this and make same as Total.
-* SUBTOTAL [Number,Double]. Ex GST line amount.
-* TAXTOTAL [Number,Double]. Calculated based on tax rate selection. From Exo but overrideable.
+* Description [Text,40]: Description of line item. Can default to Account description.
+* Quantity [Number,Double]: Optional, may save space to ignore this and treat as 1.
+* Unit Price [Number,Double]: Optional, may save space to ignore this and make same as Total.
+* Subtotal [Number,Double]: Ex GST line amount.
+* Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
 * TAXRATE_NO [Number,Long Integer]. From Exo list ie 10% GST, GST Free etc.
 
 Once entered, the information can be saved as a Draft or Submitted for approval.
