@@ -1,5 +1,5 @@
 #### Card
-**As an accounts officer, I want to check and process approved Purchase Orders so that they can create creditor invoices in Exo**
+**As a processor I want to check and process approved Purchase Orders so that they can create creditor invoices in Exo**
 
 This user story is implemented under [this issue.](../issues/11)
 
