@@ -11,11 +11,12 @@ Related User Stories:
 A user's role determines some of the operations (s)he can perform:
 * restrictions on changing a purchase order are documented [here.](../wiki/Edit-Purchase-Order)
 * restrictions on the ability to change the state of a PO are documented below
+* only _administrators_ can alter user records or other admin functions
 
 State changes:
-* a _user_ can only change state from Draft to Submitted - or retrieve it from Submitted to Draft to change a code or an authorising manager.
+* a _creator_ can only change state from Draft to Submitted - or retrieve it from Submitted to Draft to change a code or an authorising manager.
 * only an _approver_ can change state from Submitted to Approved - or Submitted to Draft to request user changes.
-* only a _reviewer_ can change state from Approved to Processed - or Approved to Submitted for a manager to edit and re-approve.
+* only a _processorr_ can change state from Approved to Processed - or Approved to Submitted for an _approver_ to edit and re-approve.
 
 TODO: add other state changes once questions on other process stories are answered.  
 
