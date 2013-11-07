@@ -22,4 +22,13 @@ The maintenance forms all use a common structure but displayed controls vary fro
 * All forms contain a _List_ button which returns control to the index without saving changes to the record.  
 
 #### Confirmation
-Replace this text with descriptions of workflows for testing
+1. Log in as a user with admin access.
+2. Select _Users_ from _Admin_ dropdown in navigation bar and ensure index form is displayed
+3. Click on _New_ to create new record.  Save record by clicking on _Create User_ and ensure new user is displayed on index form.
+4. Click on user code of newly created record in index form and ensure User form displayed along with _Edit_, _Delete_ and _List_ buttons. Ensure fields cannot be updated.  Click on _Edit_.  
+5. Make changes, click on _List_ button and ensure unchanged record is presented on index form.
+6. Repeat 3, make changes and click on _Update User_ button and ensure changed record is presented on index form.
+7. Repeat 3, click on _Delete_ and ensure that deleted record is no longer presented on index form.
+8. Log out by clicking on _Logout_ in navigation bar and log in as user without admin access.
+9. Select _Users_ from _Admin_ dropdown in navigation bar and ensure index form is displayed without _New_ button.
+10. Click on user code of a record in index form and ensure User form displayed along with only _List_ button. Ensure fields cannot be updated.  Click on _List_ and ensure index form is displayed.
