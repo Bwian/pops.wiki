@@ -1,7 +1,7 @@
 #### Card
 **As any user, I want to be presented with a standard user interface so that the system is easy to use**
 
-This user story is implemented under [this issue.](../issues/x)
+This user story is implemented under [this issue.](../issues/16)
 
 #### Conversation
 ##### Framework
