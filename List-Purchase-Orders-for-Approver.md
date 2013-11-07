@@ -1,5 +1,5 @@
 #### Card
-**As a manager, I want to be able to list purchase orders so that I can approve them**
+**As a manager I want to be able to list purchase orders so that I can approve them**
 
 This user story is implemented under [this issue.](../issues/5)
 
