@@ -24,4 +24,4 @@ TODO: add other state changes once questions on other process stories are answer
 1. _Can a user have multiple roles or are they implicit in the hierarchy?_  Every staff member needs to be able to submit purchase order requests. Only authorised approvers can approve (along with rights to submit). Only Accounts Officers can Process (along with rights to submit). Only Finance Manager can submit, approve and process but not approve and process the same purchase order.
 
 #### Confirmation
-Replace this text with descriptions of workflows for testing
+Testing of authorisation of admin functions is covered in [User Interface Framework](./User-Interface-Framework).
