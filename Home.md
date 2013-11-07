@@ -6,6 +6,7 @@ This wiki is being used to collate user stories for the project and is consequen
 
 ***
 The links below point to high-level users stories.  These stories may contain further links to related stories.  For a full list of user stories and other wiki pages, see the [Pages](../wiki/_pages) tab.
+* [User Interface Framework](./wiki/User-Interface-Framework)
 * [Actors](./wiki/Actors-for-User-Stories)
 * [Authorisation](./wiki/Authorisation)
 * [List Purchase Orders](./wiki/List-Purchase-Orders)
