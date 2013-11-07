@@ -1,5 +1,5 @@
 #### Card
-**As a manager, I want to approve submitted Purchase Orders so that they can be processed**
+**As an approver I want to approve submitted Purchase Orders so that they can be processed**
 
 This user story is implemented under [this issue.](../issues/10)
 
