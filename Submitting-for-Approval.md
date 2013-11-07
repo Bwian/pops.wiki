@@ -1,10 +1,10 @@
 #### Card
-**As a user, I want to submit a completed purchase order for approval so that it can be processed**
+**As a creator I want to submit a completed purchase order for approval so that it can be processed**
 
 This user story is implemented under [this issue.](../issues/9)
 
 #### Conversation
-Once a Purchase Order is complete, a Submit button on the Create/Edit form will change the status to Submitted and queue it for approval by a manager. 
+Once a Purchase Order is complete, a Submit button on the Create/Edit form will change the status to Submitted and queue it for approval by an approver. 
 
 #### Questions
 1. _How is the manager selected?  What if (s)he is not available?  Should the user be able to change the manager on a Submitted PO?_  We have a limited list of approvers (Managers and Coordinators) so they could be selected from a drop down list. Maybe each user could assign a default approver (ie their manager). It should be possible for a user to "Unlock" a submitted purchase order for editing to correct a mistake or change the approver and resubmit. This would need to ensure that the manager does not have it open to approve at the same time. 
