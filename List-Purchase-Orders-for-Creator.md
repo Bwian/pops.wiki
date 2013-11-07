@@ -1,5 +1,5 @@
 #### Card
-**As a user, I want to be able to list my purchase orders so that I can monitor their status**
+**As a creator I want to be able to list my purchase orders so that I can monitor their status**
 
 This user story is implemented under [this issue.](../issues/4)
 
