@@ -16,5 +16,6 @@ The following columns are required (the corresponding TAX_RATES column names are
 * _rate_ (RATE)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/taxrates.csv)
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
