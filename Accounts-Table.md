@@ -14,5 +14,7 @@ The following columns are required (the corresponding GL_ACCS column names are i
 * name (NAME)
 * tax_rate_id (TAXSTATUS) 
 
+Sample data may be found [here.](../blob/master/db/MYOB%20data/accounts.csv)
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
