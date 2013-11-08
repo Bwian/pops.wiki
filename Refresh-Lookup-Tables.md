@@ -1,7 +1,7 @@
 #### Card
 **As an administrator I want to refresh data from MYOB tables so that users can fill out purchase orders correctly**
 
-This user story is implemented under [this issue.](../issues/x)
+This user story is implemented under [this issue.](../issues/18)
 
 Related User Stories:
 * [Data from MYOB Exo](./Data-from-MYOB-Exo) 
