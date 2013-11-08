@@ -1,0 +1,13 @@
+#### Card
+**As any user I want to be able to select program codes from the BRANCHES MYOB table**
+
+This user story is implemented under [this issue.](../issues/x)
+
+Related User Stories:
+* [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
+
+#### Conversation
+The primary purpose of the data is for display in a dropdown list to select a program code when creating a purchase order line item.  A function to display a list of programs should also be supplied. 
+
+#### Confirmation
+Replace this text with descriptions of workflows for testing
