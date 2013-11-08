@@ -1,0 +1,5 @@
+POPS relies on some data from the MYOB Exo SQL Server database, both to display things like supplier names and return invoice information to MYOB when the purchase order is finally processed.  There are at least three ways of doing this:
+
+1. **Connecting directly to the MYOB database:** There are several problems with this: rails 4 does not currently have a native SQL Server adapter so creating relationships across the two databases will require extra coding; performance is likely to be an issue, particularly when building dropdown lists of suppliers; and if the connection to the MYOB database is down, purchase orders cannot be created.
+2. **Extracting and caching the data from the MYOB database on startup:** This removes the performance problem  and partially resolves the connection one but means a mechanism of refreshing the cache would be required.
+3. **Storing the MYOB data in the POPS database:** This solves all the problems with option 1 but still requires a mechanism to refresh the MYOB-based tables in POPS. 
