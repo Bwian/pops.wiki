@@ -20,5 +20,7 @@ The following columns are required (the corresponding CR_ACCS column names are i
 * _email_ (EMAIL)
 * _tax_rate_id (TAXSTATUS)
 
+Sample data may be found [here.](../blob/master/db/MYOB%20data/suppliers.csv)
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
