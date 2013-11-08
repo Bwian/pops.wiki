@@ -10,15 +10,15 @@ Related User Stories:
 The primary purpose of the data is for display in a dropdown list to select a supplier when creating a purchase order.  A function to display a list of suppliers should also be supplied.
 
 The following columns are required (the corresponding CR_ACCS column names are in upper case):
-* _id_ (ACCNO)
-* _name_ (NAME)
-* _address1_ (ADDRESS1)
-* _address2_ (ADDRESS2)
-* _address3_ (ADDRESS3)
-* _phone_ (PHONE)
-* _fax_ (FAX)
-* _email_ (EMAIL)
-* _tax_rate_id_ (TAXSTATUS)
+* id (ACCNO)
+* name (NAME)
+* address1 (ADDRESS1)
+* address2 (ADDRESS2)
+* address3 (ADDRESS3)
+* phone (PHONE)
+* fax (FAX)
+* email (EMAIL)
+* tax_rate_id (TAXSTATUS)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/suppliers.csv)
 
