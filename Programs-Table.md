@@ -1,7 +1,7 @@
 #### Card
 **As any user I want to be able to select program codes from the BRANCHES MYOB table**
 
-This user story is implemented under [this issue.](../issues/x)
+This user story is implemented under [this issue.](../issues/21)
 
 Related User Stories:
 * [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
