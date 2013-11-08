@@ -13,5 +13,7 @@ The following columns are required (the corresponding CR_ACCS column names are i
 * id (BRANCHNO)
 * name (BRANCHNAME)
 
+Sample data may be found [here.](../blob/master/db/MYOB%20data/programs.csv)
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
