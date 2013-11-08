@@ -18,7 +18,7 @@ The following columns are required (the corresponding CR_ACCS column names are i
 * _phone_ (PHONE)
 * _fax_ (FAX)
 * _email_ (EMAIL)
-* _tax_rate_id (TAXSTATUS)
+* _tax_rate_id_ (TAXSTATUS)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/suppliers.csv)
 
