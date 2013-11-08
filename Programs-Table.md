@@ -9,5 +9,9 @@ Related User Stories:
 #### Conversation
 The primary purpose of the data is for display in a dropdown list to select a program code when creating a purchase order line item.  A function to display a list of programs should also be supplied. 
 
+The following columns are required (the corresponding CR_ACCS column names are in upper case):
+* id (BRANCHNO)
+* name (BRANCHNAME)
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
