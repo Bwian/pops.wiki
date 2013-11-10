@@ -15,6 +15,10 @@ The purchase order consists of the following information:
 * Order No: ORDERNO. Auto generated - no override
 * Creation date
 * Creator
+* Approver
+* Approval date
+* Processor
+* Process date
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
