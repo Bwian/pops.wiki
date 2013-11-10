@@ -28,6 +28,8 @@ Purchase orders must be in one of the following statuses:
 * _Approved_ - approved by manager and available for printing.
 * _Processed_ - in the accounts system ready for payment.
 
+The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
+
 #### Questions
 1. _What information is required on each line?_ Order No; Invoice No, Supplier, Amount, Creator/Approver, Status
 2. _Is different information required depending on the Actor?_ Yes, Creator list would need to show Approver and not creator, Approver list would need to show Creator and not Approver, Processor list would need to show Creator (maybe).
