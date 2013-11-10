@@ -16,6 +16,7 @@ The purchase order consists of the following information:
 * Creation date
 * Creator
 
+The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
 * Program: BRANCHNO [Number,Long Integer]. From Exo list.
 * Account: GLACCNO [Number,Long Integer]. From Exo list.
