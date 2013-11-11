@@ -1,0 +1,20 @@
+#### Card
+**As any user I want the payment date to be calculated using rules in the CREDIT_STATUSES MYOB table**
+
+This user story is implemented under [this issue.](../issues/x)
+
+Related User Stories:
+* [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
+
+#### Conversation
+The primary purpose of the data is for display in a dropdown list to calculate the payment date when creating a purchase order.  A function to display a list of credit statuses should also be supplied. 
+
+The following columns are required (the corresponding CREDIT_STATUSES column names are in upper case):
+* id (STATUSNO)
+* name (STATUSDESC)
+* factor (CREDIT_FACTOR)
+
+Sample data may be found [here.](../blob/master/db/MYOB%20data/credit_statuses.csv)
+
+#### Confirmation
+Replace this text with descriptions of workflows for testing
