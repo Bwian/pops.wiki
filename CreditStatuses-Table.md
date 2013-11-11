@@ -2,7 +2,7 @@
 **As any user I want the payment date to be calculated using rules in the CREDIT_STATUSES MYOB table**
 
 This user story is implemented under [this issue.](../issues/x)
-
+Discussion around calculation of payment date can be found under [this issue.](../issues/25) 
 Related User Stories:
 * [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
 
