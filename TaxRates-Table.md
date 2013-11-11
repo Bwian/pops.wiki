@@ -15,7 +15,7 @@ The following columns are required (the corresponding TAX_RATES column names are
 * shortname (SHORTNAME)
 * rate (RATE)
 
-Sample data may be found [here.](../blob/master/db/MYOB%20data/taxrates.csv)
+Sample data may be found [here.](../blob/master/db/MYOB%20data/tax_rates.csv)
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
