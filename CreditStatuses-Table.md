@@ -6,6 +6,7 @@ Discussion around calculation of payment date can be found under [this issue.](.
 
 Related User Stories:
 * [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
+* [Create New Purchase Order](../wiki/Create-New-Purchase-Order)
 
 #### Conversation
 The primary purpose of the data is for display in a dropdown list to calculate the payment date when creating a purchase order.  A function to display a list of credit statuses should also be supplied. 
