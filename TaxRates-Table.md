@@ -10,10 +10,10 @@ Related User Stories:
 The primary purpose of the data is for display in a dropdown list to select a tax rate when creating a purchase order line item.  A function to display a list of tax rates should also be supplied. 
 
 The following columns are required (the corresponding TAX_RATES column names are in upper case):
-* _id_ (SEQNO)
-* _name_ (NAME)
-* _shortname_ (SHORTNAME)
-* _rate_ (RATE)
+* id (SEQNO)
+* name (NAME)
+* shortname (SHORTNAME)
+* rate (RATE)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/taxrates.csv)
 
