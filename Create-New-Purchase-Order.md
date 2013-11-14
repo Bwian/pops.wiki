@@ -1,7 +1,10 @@
 #### Card
 **As a creator I want to create new purchase orders**
 
-This user story is implemented under [this issue.](../issues/7)
+This user story is implemented under two issues:
+
+* [Create New Purchase Order Header](../issues/27)
+* [Create New Purchase Order](../issues/7)
 
 #### Conversation
 The purchase order consists of the following information:
