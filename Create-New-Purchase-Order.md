@@ -28,11 +28,9 @@ The table creation script can be found in the [schema creation script](../blob/m
 * Program: BRANCHNO [Number,Long Integer]. From Exo list.
 * Account: GLACCNO [Number,Long Integer]. From Exo list.
 * Description [Text,40]: Description of line item. Can default to Account description.
-* Quantity [Number,Double]: Optional, may save space to ignore this and treat as 1.
-* Unit Price [Number,Double]: Optional, may save space to ignore this and make same as Total.
-* Subtotal [Number,Double]: Ex GST line amount.
 * Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
 * TAXRATE_NO [Number,Long Integer]. From Exo list ie 10% GST, GST Free etc.
+Line items should be presented in reverse chronological order.
 
 Once entered, the information can be saved as a Draft or Submitted for approval.
  
@@ -45,10 +43,6 @@ Once entered, the information can be saved as a Draft or Submitted for approval.
 6. _Is the Accounts Officer allowed to create Purchase Orders?_  The Accounts Officer is allowed to create Purchase Orders ie for personal reimbursement and will need a manager to authorise before being able to process for payment.
 7. _To avoid confusion with the lineitem account, can we change Account in the header to Supplier?_  Yes
 8. _Where does TAXRATE-NO come from?_ dbo-TAX-RATES table emailed
-9. _Is the unit price ex-GST?_ 
-10. _Do you really need to display the sub-total?_
-11. _Is the tax rate displayed as TAX-RATES.RATE or SHORTNAME?_
-12. _I'm thinking that we probably shouldn't store the sub-total or total but just calculate from quantity x unit price x GST?_
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
