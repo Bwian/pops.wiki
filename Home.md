@@ -5,7 +5,7 @@ Although technically a public project, POPS is being developed for a specific No
 This wiki is being used to collate user stories for the project and is consequently only editable by collaborators.  User story pages are linked to issues with the same title.
 
 ***
-The links below point to high-level users stories.  These stories may contain further links to related stories.  For a full list of user stories and other wiki pages, see the [Pages](../wiki/_pages) tab.
+The links below point to high-level users stories.  These stories may contain further links to related stories.  For a full list of user stories and other wiki pages, see the [Pages](./_pages) tab.
 * [User Interface Framework](./wiki/User-Interface-Framework)
 * [Actors](./wiki/Actors-for-User-Stories)
 * [Authorisation](./wiki/Authorisation)
