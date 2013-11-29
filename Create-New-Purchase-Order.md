@@ -6,6 +6,9 @@ This user story is implemented under two issues:
 * [Create New Purchase Order Header](../issues/27)
 * [Create New Purchase Order](../issues/7)
 
+Related User Stories:
+* [Create New Line Item](../wiki/Create-New-Line-Item)
+
 #### Conversation
 The purchase order consists of the following information:
 ##### Header
@@ -25,18 +28,11 @@ The purchase order consists of the following information:
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
-* Description [Text,40]: Description of line item. Can default to Account description.
-* Program: BRANCHNO [Number,Long Integer]. From Exo list.
-* Account: GLACCNO [Number,Long Integer]. From Exo list.
-* TAXRATE_NO [Number,Long Integer]. From Exo list ie 10% GST, GST Free etc.
-* Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
 
-Line items should be created on a separate form then presented on the order form in reverse chronological order by time created.
+Line items should be created on a separate form then presented on the order form in reverse chronological order by time created.  Access to the [Line Item form](../wiki/Create-New-Line-Item) is by pressing on the _Add Item_ button to create new line items or clicking on an item description to edit or delete the item.
 
-Once entered, the information can be saved as a Draft or Submitted for approval.
+Once entered, the information can be left as a Draft or Submitted for approval.
 
-The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
- 
 #### Questions
 1. _What information is required to create a new PO?  Please supply field names and datatypes for header and line items in the Conversation section_  See above
 2. _What fields will be filled with information from Exo?_  See above
