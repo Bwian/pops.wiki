@@ -16,23 +16,26 @@ The purchase order consists of the following information:
 * Invoice No: INVNO [Text,20]. Can be blank for order. Required for processing.
 * Reference: REF1 [Text,20]. Optional. Used for additional invoice references.
 * Order No: ORDERNO. Auto generated - no override
-* Creation date
+* Creation date/time
 * Creator
 * Approver
-* Approval date
+* Approval date/time
 * Processor
-* Process date
+* Process date/time
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
+* Description [Text,40]: Description of line item. Can default to Account description.
 * Program: BRANCHNO [Number,Long Integer]. From Exo list.
 * Account: GLACCNO [Number,Long Integer]. From Exo list.
-* Description [Text,40]: Description of line item. Can default to Account description.
-* Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
 * TAXRATE_NO [Number,Long Integer]. From Exo list ie 10% GST, GST Free etc.
-Line items should be presented in reverse chronological order.
+* Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
+
+Line items should be created on a separate form then presented on the order form in reverse chronological order by time created.
 
 Once entered, the information can be saved as a Draft or Submitted for approval.
+
+The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
  
 #### Questions
 1. _What information is required to create a new PO?  Please supply field names and datatypes for header and line items in the Conversation section_  See above
