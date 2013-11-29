@@ -1,8 +1,7 @@
 #### Card
 **As a submitter I want to create and edit line items on an order**
 
-This user story is implemented under several issues:
-* [this issue.](../issues/32)
+This user story is implemented under [this issue.](../issues/32)
 
 Related User Stories:
 * [Create New Purchase Order](../wiki/Create-New-Purchase-Order)
@@ -16,6 +15,8 @@ The line items form is opened from the [Purchase Orders](../wiki/Create-New-Purc
 * Tax Total [Number,Double]: Calculated based on tax rate selection. From Exo but overrideable.
 
 Prices are [entered tax inclusive](../issues/29) with GST calculated and displayed on the [Purchase Orders](../wiki/Create-New-Purchase-Order) form.
+
+The default tax rate is determined by the following hierarchy.  (see also [this issue](../issues/30).)
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
 
