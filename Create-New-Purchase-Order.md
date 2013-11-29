@@ -29,7 +29,7 @@ The purchase order consists of the following information:
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
 
-Line items should be created on a separate form then presented on the order form in reverse chronological order by time created.  Access to the [Line Item form](../wiki/Create-New-Line-Item) is by pressing on the _Add Item_ button to create new line items or clicking on an item description to edit or delete the item.
+Line items should be created on a separate form then presented on the order form in [reverse chronological order](../issues/28) by time created.  Access to the [Line Item form](../wiki/Create-New-Line-Item) is by pressing on the _Add Item_ button to create new line items or clicking on an item description to edit or delete the item.
 
 Once entered, the information can be left as a Draft or Submitted for approval.
 
