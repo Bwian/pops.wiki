@@ -25,13 +25,20 @@ The purchase order consists of the following information:
 * Approval date/time
 * Processor
 * Process date/time
+* Status - _Draft_ when first created
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
 
 Line items should be created on a separate form then presented on the order form in [reverse chronological order](../issues/28) by time created.  Access to the [Line Item form](../wiki/Create-New-Line-Item) is by pressing on the _Add Item_ button to create new line items or clicking on an item description to edit or delete the item.
 
-Once entered, the information can be left as a Draft or Submitted for approval.
+The following information is displayed on each line:
+* TODO
+
+##### Footer
+* Sub-total
+* GST
+* Total
 
 #### Questions
 1. _What information is required to create a new PO?  Please supply field names and datatypes for header and line items in the Conversation section_  See above
