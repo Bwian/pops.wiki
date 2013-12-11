@@ -33,7 +33,11 @@ The table creation script can be found in the [schema creation script](../blob/m
 Line items should be created on a separate form then presented on the order form in [reverse chronological order](../issues/28) by time created.  Access to the [Line Item form](../wiki/Create-New-Line-Item) is by pressing on the _Add Item_ button to create new line items or clicking on an item description to edit or delete the item.
 
 The following information is displayed on each line:
-* TODO
+* description
+* account name
+* program code
+* tax code
+* price
 
 ##### Footer
 * Sub-total
