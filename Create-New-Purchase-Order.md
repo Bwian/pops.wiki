@@ -21,7 +21,7 @@ The purchase order consists of the following information:
 * Order No: ORDERNO. Auto generated - no override
 * Creation date/time
 * Creator
-* Approver
+* Approver - defaults to User.approver
 * Approval date/time
 * Processor
 * Process date/time
