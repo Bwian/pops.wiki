@@ -22,6 +22,8 @@ The default tax rate is determined by the following hierarchy.  (see also [this 
 2. Accounts.tax_rate_id
 3. Default (32 - 10% NONCAP PURCH)
 
+Program and account should default to last entered values.
+
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
 
 #### Confirmation
