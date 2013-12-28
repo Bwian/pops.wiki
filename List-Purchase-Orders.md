@@ -8,6 +8,7 @@ Related User Stories:
 * [List Purchase Orders for Approver](../wiki/List-Purchase-Orders-for-Approver)
 * [List Purchase Orders for Processor](../wiki/List-Purchase-Orders-for-Processor)
 * [Filter Purchase Orders by Selected Statuses](../wiki/Filter-Purchase-Orders-by-Selected-Statuses)
+* [Sort Purchase Orders](../wiki/Sort-Purchase-Orders)
 
 #### Conversation
 The purchase order list should contain the following information:
@@ -22,6 +23,8 @@ The purchase order list should contain the following information:
 * Status
 
 Drop-down list containing valid roles (Creator/Approver/Processor) sets default search parameters.  (see individual stories for each role).  Default status filters may be overridden as documented in [this story.](../wiki/Filter-Purchase-Orders-by-Selected-Statuses)  
+
+Purchase orders may be sorted as documented in [this story.](../wiki/Sort-Purchase-Orders)
 
 Purchase orders must be in one of the following statuses:
 * _Draft_ - saved but not submitted
