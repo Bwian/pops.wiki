@@ -7,7 +7,7 @@ Related User Stories:
 * [List Purchase Orders](../wiki/List-Purchase-Orders)
 
 #### Conversation
-Replace this text with implementation notes 
+When the role _Processor_ is selected from the drop-down list, purchase orders of status _Approved_ are displayed by default.  Other statuses may be selected by setting associated checkboxes.  
 
 #### Questions
 1. _Can the accounts officer see Draft and Submitted POs?_  The Accounts Officer should only see their own draft and submitted order like any other user. On the Review tab/screen they should only see approved orders.
