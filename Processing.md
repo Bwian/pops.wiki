@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/11)
 
 #### Conversation
-
+The processor and approver may not be the same person.
 
 #### Questions
 1. _Can you describe the subsequent workflow a little more?  What happens once the creditor invoice is created in Exo?  How are they matched with invoices from the supplier?_  The invoice is usually present when the purchase order is processed unless we have to pay first and receive the invoice on delivery. A purchase order would be used temporarily in place of the invoice in this case. The invoice is usually marked with the supplier account number and placed in a tray ready for payment. When a payment run is processed Exo lists all invoices due for payment and the Accounts Officer releases them one by one to create a payment run. Invoices are then filed under that payment reference once processed. We need a way to add the purchase order number to the physical document to check authorisation. Maybe a label printer could be used to print the supplier account number and the purchase order number on Processing.
