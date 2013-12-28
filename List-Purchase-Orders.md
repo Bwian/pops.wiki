@@ -11,12 +11,14 @@ Related User Stories:
 #### Conversation
 The purchase order list should contain the following information:
 * Purchase Order No 
-* Invoice No 
 * Supplier name 
+* Invoice No 
 * Amount 
-* Creator/Authoriser 
+* Date created  
+* Creator
+* Date authorised
+* Authoriser 
 * Status
-* Date created 
 
 [AS] I think that we should have separate screens for the functions of Submit / Approve / Review. These could be separate tabs showing only orders that have been created by the user under "Submit" and only orders that have been referred for approval under "approve" and only approved orders under "Review. Each tab could have an indicator of how many are submitted but not approved.
 
