@@ -7,7 +7,7 @@ Related User Stories:
 * [List Purchase Orders](../wiki/List-Purchase-Orders)
 
 #### Conversation
-Replace this text with implementation notes 
+When the role _Approver_ is selected from the drop-down list, purchase orders assigned to the user for approval are displayed.  Orders of status _Submitted_ are displayed by default.  Other statuses may be selected by setting associated checkboxes. 
 
 #### Questions
 1. _Does the manager need to be able to filter the list by status?_  I think that a separate page or tab should be used to separate the manager's own purchase orders from those submitted to the manager for approval. On the approval page it could filter by status including combinations such as "Submitted and Approved", "All", "Processed Only" and to be able to sort by any field and filter by search terms.
