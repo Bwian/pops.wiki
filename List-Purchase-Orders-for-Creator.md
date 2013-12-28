@@ -7,7 +7,7 @@ Related User Stories:
 * [List Purchase Orders](../wiki/List-Purchase-Orders)
 
 #### Conversation
-Replace this text with implementation notes 
+When the role _Creator_ is selected from the drop-down list, purchase orders created by the user are displayed.  Orders of status _Draft_ and _Submitted_ are displayed by default.  Other statuses may be selected by setting associated checkboxes. 
 
 #### Questions
 1. _Can the user only see his/her POs?_ Yes. The user should see draft, submitted and approved orders with processed orders hidden by default.
