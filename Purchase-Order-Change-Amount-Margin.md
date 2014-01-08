@@ -1,7 +1,7 @@
 #### Card
 **As a <role> I want <goal/desire> so that <benefit>**
 
-This user story is implemented under [this issue.](../issues/42)
+This user story is implemented under [this issue.](../issues/43)
 
 Related User Stories:
 * [Edit Purchase Order](../wiki/Edit-Purchase-Order)
