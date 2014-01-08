@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/41)
 
 Related User Stories:
-* [User Story](../wiki/User-Story) - remove if not needed 
+* [Edit Purchase Order](../wiki/Edit-Purchase-Order) 
 
 #### Conversation
 Replace this text with implementation notes 
