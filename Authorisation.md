@@ -17,6 +17,7 @@ Order State changes:
 * a _creator_ can only change state from Draft to Submitted - or retrieve it from Submitted to Draft to change a code or an authorising manager.
 * only an _approver_ can change state from Submitted to Approved - or Submitted to Draft to request user changes.
 * only a _processor_ can change state from Approved to Processed - or Approved to Submitted for an _approver_ to edit and re-approve.
+* the same user can't approve and process the same order
 
 TODO: add other state changes once questions on other process stories are answered.  
 
