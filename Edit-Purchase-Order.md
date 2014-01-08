@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/8)
 
 Related User Stories:
-* [Notify Creator and Approver of Changes to Purchase Order](../wiki/Edit-Purchase-Order)
+* [Notify Creator and Approver of Changes to Purchase Order](../wiki/Notify-Creator-and-Approver-of-Changes-to-Purchase-Order)
 
 #### Conversation
 POs are edited on the same form as they are [created](Create-New-Purchase-Order).  The following restrictions apply:
