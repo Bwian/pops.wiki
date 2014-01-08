@@ -6,6 +6,7 @@ This user story is implemented under [this issue.](../issues/8)
 Related User Stories:
 * [Notify Creator and Approver of Changes to Purchase Order](../wiki/Notify-Creator-and-Approver-of-Changes-to-Purchase-Order)
 * [Track Changes to Purchase Order](../wiki/Track-Changes-to-Purchase-Order)
+* [Purchase Order Change Amount Margin](../wiki/Purchase-Order-Change-Amount-Margin)
 
 #### Conversation
 POs are edited on the same form as they are [created](Create-New-Purchase-Order).  The following restrictions apply:
