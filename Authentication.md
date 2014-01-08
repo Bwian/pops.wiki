@@ -6,6 +6,7 @@ This user story is implemented under [this issue.](../issues/13)
 Related User Stories:
 * [Authorisation](./Authorisation) 
 * [Users Table and Maintenance Forms](./Users-Table-and-Maintenance-Forms)
+* [Use Microsoft Active Directory for Authentication](../wiki/Use-Microsoft-Active-Directory-for-Authentication)
 
 #### Conversation
 Initially use basic custom authentication setup with login and encrypted password or possible open-source solutions.  Standard [Users table setup](./Users-Table-and-Maintenance-Forms) will still be used for authorisation if Microsoft Active Directory is used for authentication later.  For now, no password change mechanism will be implemented - password setup and changes will be handled by the admin user.
