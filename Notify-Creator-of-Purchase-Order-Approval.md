@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/38)
 
 Related User Stories:
-* [User Story](../wiki/User-Story) - remove if not needed 
+* [Approval for Processing](../wiki/Approval-for-Processing) 
 
 #### Conversation
 Replace this text with implementation notes 
