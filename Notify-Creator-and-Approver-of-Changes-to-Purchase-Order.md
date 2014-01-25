@@ -7,7 +7,7 @@ Related User Stories:
 * [Edit Purchase Order](../wiki/Edit-Purchase-Order) 
 
 #### Conversation
-When the purchase order is modified by someone other than the creator, the user next down the chain is notified.  (i.e. if the processor changes the order, the approver is notified; if the approver changes the order, the creator is notified).  The user changing the purchase order may optionally add notes to the order, then a copy of the order is emailed to the appropriate user.     
+When the purchase order is modified by someone other than the creator, the user next down the chain is notified.  (i.e. if the processor changes the order, the approver is notified; if the approver changes the order, the creator is notified).  The user changing the purchase order may optionally add notes to the order, then a copy of the order is emailed to the appropriate user.  This includes when the processor or approver downgrades the status to return the order for review.     
 
 #### Questions
 1. _If the processor changes the order should the creator also be notified?_  Answer here ...
