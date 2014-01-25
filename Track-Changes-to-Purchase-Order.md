@@ -1,16 +1,16 @@
 #### Card
-**As a <role> I want <goal/desire> so that <benefit>**
+**As any user I want to track changes to a purchase order so that an audit trail exists**
 
 This user story is implemented under [this issue.](../issues/41)
 
 Related User Stories:
 * [Edit Purchase Order](../wiki/Edit-Purchase-Order)
+* [Display Audit Records](../wiki/Display-Audit-Records)
 
 #### Conversation
-Replace this text with implementation notes 
+When a submitted or approved purchase order (or any associated item) is changed, an audit record containing the date and time of the change, the column name and its original contents is written to the audits table. 
 
-#### Questions
-1. _This is the question?_  Answer here ...
+Changes to Draft purchase orders are not tracked.  Changes of status from Submitted to Approved and from Approved to Processed are not tracked.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
