@@ -8,7 +8,7 @@ Related User Stories:
 * [Display Audit Records](../wiki/Display-Audit-Records)
 
 #### Conversation
-When a submitted or approved purchase order (or any associated item) is changed, an audit record containing the date and time of the change, the column name and its original contents is written to the audits table. 
+When a submitted or approved purchase order (or any associated item) is changed or deleted, an audit record containing the date and time of the change, the column name and its original contents is written to the audits table. Audit records are linked to their associated order by the audits.order_id column.  This column is set to null for deleted orders. 
 
 Changes to Draft purchase orders are not tracked.  Changes of status from Submitted to Approved and from Approved to Processed are not tracked.
 
