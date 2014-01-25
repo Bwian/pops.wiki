@@ -12,5 +12,8 @@ When a submitted or approved purchase order (or any associated item) is changed 
 
 Changes to Draft purchase orders are not tracked.  Changes of status from Submitted to Approved and from Approved to Processed are not tracked.
 
+#### Questions
+1. _Should we physically delete purchase orders or just flag them as logically deleted (e.g. set status to X)?_  Answer here ...
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
