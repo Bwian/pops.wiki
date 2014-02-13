@@ -9,10 +9,11 @@ Related User Stories:
 * [Purchase Order Change Amount Margin](../wiki/Purchase-Order-Change-Amount-Margin)
 
 #### Conversation
-POs are edited on the same form as they are [created](Create-New-Purchase-Order).  The following restrictions apply:
+POs are edited on the same form as they are [created](Create-New-Purchase-Order).  An _Edit_ button on the order or item form opens the form in edit mode.  The _Edit_ button is only displayed under certain conditions: 
 * _Creator_ - Can only change POs created by them which are still in Draft mode
 * _Approver_ - Can only change POs created by them which are still in Draft or POs Submitted to them for Approval 
 * _Processor_ - Can only change POs which have been Approved  
+* A _processed_ record cannot be edited.
 
 #### Questions
 1. _Will a manager need to be able to set the status back to Draft to return the PO to the originating user?_  Yes. This would also need to be flagged as returned in case the user thinks it is something else and allow for a notes section to say why the manager returned it.
