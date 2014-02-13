@@ -4,7 +4,8 @@
 This user story is implemented under [this issue.](../issues/12)
 
 Related User Stories:
-* [Edit Purchase Order](../wiki/Edit-Purchase-Order) 
+* [Edit Purchase Order](../wiki/Edit-Purchase-Order)
+* [Delete Purchase Order](../wiki/Delete-Purchase-Order)  
 * [Authentication](../wiki/Authentication) 
 
 #### Conversation
