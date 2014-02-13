@@ -22,6 +22,9 @@ Order State changes:
 
 TODO: add other state changes once questions on other process stories are answered.  
 
+See [Edit Purchase Order](../wiki/Edit-Purchase-Order) for authorisation of editing functionality.
+See [Delete Purchase Order](../wiki/Delete-Purchase-Order) for authorisation of deleting functionality.
+
 #### Questions
 1. _Can a user have multiple roles or are they implicit in the hierarchy?_  Every staff member needs to be able to submit purchase order requests. Only authorised approvers can approve (along with rights to submit). Only Accounts Officers can Process (along with rights to submit). Only Finance Manager can submit, approve and process but not approve and process the same purchase order.
 
