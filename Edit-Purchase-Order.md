@@ -9,7 +9,7 @@ Related User Stories:
 * [Purchase Order Change Amount Margin](../wiki/Purchase-Order-Change-Amount-Margin)
 
 #### Conversation
-POs are edited on the same form as they are [created](Create-New-Purchase-Order).  An _Edit_ button on the order or item form opens the form in edit mode.  The _Edit_ button is only displayed under certain conditions: 
+POs are edited on the same form as they are [created](Create-New-Purchase-Order).  An _Edit_ button on the order or item form opens the form in edit mode.  The _Edit_ and _Add Item_ buttons are only displayed under certain conditions: 
 * _Creator_ - Can only change POs created by them which are still in Draft mode
 * _Approver_ - Can only change POs created by them which are still in Draft or POs Submitted to them for Approval 
 * _Processor_ - Can only change POs which have been Approved  
