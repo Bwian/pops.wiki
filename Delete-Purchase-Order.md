@@ -1,5 +1,5 @@
 #### Card
-**As any user I want to delete Purchase Orders which are no longer neede**
+**As any user I want to delete Purchase Orders which are no longer needed**
 
 This user story is implemented under [this issue.](../issues/49)
 
