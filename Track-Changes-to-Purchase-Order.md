@@ -8,7 +8,9 @@ Related User Stories:
 * [Display Audit Records](../wiki/Display-Audit-Records)
 
 #### Conversation
-When a submitted or approved purchase order (or any associated item) is changed or deleted, an audit record containing the date and time of the change, the column name and its original contents is written to the audits table. Audit records are linked to their associated order by the audits.order_id column.  This column is set to null for deleted orders. 
+When a submitted or approved purchase order (or any associated item) is changed or deleted, an audit record containing the date and time of the change, the column name and its original contents is written to the audits table. Audit records are linked to their associated order by the audits.order_id column.  This will result in orphan Audit records if orders are physically deleted.
+
+_BC: 20/2/2014 - Don't do anything with this yet.  A better way to handle this might be to convert the order to XML using ActiveRecord Serialization and store the original.  The XML could then perhaps be used to drive the PDF production and display the original and new PO side by side.  Might be able to highlight the changes too._ 
 
 Changes to Draft purchase orders are not tracked.  Changes of status from Submitted to Approved and from Approved to Processed are not tracked.
 
