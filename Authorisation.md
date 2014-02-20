@@ -10,7 +10,7 @@ Related User Stories:
 
 #### Conversation
 A user's role determines some of the operations (s)he can perform:
-* restrictions on changing a purchase order are documented [here.](../wiki/Edit-Purchase-Order)
+* restrictions on changing or deleting a purchase order are documented [here.](../wiki/Edit-Purchase-Order)
 * restrictions on the ability to change the state of a PO are documented below
 * only _administrators_ can alter user records or perform other admin functions
 * only users with User.creator set to true can create orders (New Order button active)
