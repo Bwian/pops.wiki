@@ -6,16 +6,13 @@ This user story is implemented under [this issue.](../issues/49)
 Related User Stories:
 * [Notify Creator and Approver of Changes to Purchase Order](../wiki/Notify-Creator-and-Approver-of-Changes-to-Purchase-Order)
 * [Track Changes to Purchase Order](../wiki/Track-Changes-to-Purchase-Order)
+* [Edit Purchase Order](../wiki/Edit-Purchase-Order)
 
 #### Conversation
-POs are edited on the same form as they are [created](Create-New-Purchase-Order).  An _Edit_ button on the order or item form opens the form in edit mode.  The _Edit_ button is only displayed under certain conditions: 
-* _Creator_ - Can only delete POs created by them which are still in Draft mode
-* _Approver_ - Can only delete POs created by them which are still in Draft or POs Submitted to them for Approval 
-* _Processor_ - Can only change POs which have been Approved  
-* A _processed_ record cannot be deleted.
+POs are deleted using the same form as they are [created](Create-New-Purchase-Order).  A _Delete_ button on the order form prompts the user to approve the deletion.  The _Delete_ button is only displayed under certain conditions.  These conditions are as for [editing a purchase order](../wiki/Edit-Purchase-Order).
 
 #### Questions
-1. _This is the questions_  Answer here ...
+1. _Should we physically or logically delete the purchase order?_  Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
