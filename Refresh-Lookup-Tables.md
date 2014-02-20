@@ -14,7 +14,7 @@ Note restrictions on records to be extracted for the [Accounts Table](./Accounts
 #### Questions
 1. _Is information often deleted from the associated MYOB tables?_  Creditors are not deleted but maybe once a year we might move all historical data to a new cost centre or account code and delete or rename the old code.
 2. _How critical is it that deleted records no longer be available for selection?  What would happen if say a non-existent supplier number was passed to the accounts system during purchase order processing?_  I imagine that if a non existent supplier, cost centre or account code was sent to Exo it would fail or create a record that is not linked to a supplier and can not be paid. It might be good to include a verification system and an error report if a data is not valid or fails due to network failure etc. If the concern is around caching data then maybe we could have a manual system to refresh the cache in the rare event that codes are deleted or moved. This process usually requires the involvement of external consultants to ensure that data is not lost or corrupted.
-3. _There are a lot of suppliers (nearly 100) with more than one record in CR_ACCS. (eg. Sectrol has 6 and Rodd Locksmiths has 9!)  How do you want to handle these?_  Answer here ...
+3. _There are a lot of suppliers (nearly 100) with more than one record in CR-ACCS. (eg. Sectrol has 6 and Rodd Locksmiths has 9!)  How do you want to handle these?_  Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
