@@ -16,6 +16,7 @@ Changes to Draft purchase orders are not tracked.  Changes of status from Submit
 
 #### Questions
 1. _Should we physically delete purchase orders or just flag them as logically deleted (e.g. set status to X)?_  See discussion under [Delete Purchase Order](../wiki/Delete-Purchase-Order).
+2. _If the purchase order is set back to Draft by the Approver, do subsequent changes by the Creator to the Draft need to be tracked?_  Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
