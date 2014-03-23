@@ -10,8 +10,8 @@ Related User Stories:
 This should be implemented as a simple text box on the order form.  The primary purpose is to pass information to other users about the order.  
 
 #### Questions
-1. _Are there situations where notes need to be printed on the purchase order for the vendor's information?_  Answer here ...
-2. _If so, do we need two fields or a flag to say whether they're printed or not?_  Answer here ...
+1. _Are there situations where notes need to be printed on the purchase order for the vendor's information?_  Vendor notes would usually be included in the line item. We may need the ability to add a notes line to an order without a cost in case there is not enough room to include the full description of the goods but this is not essential in version 1.
+2. _If so, do we need two fields or a flag to say whether they're printed or not?_  No. Any information for the vendor can be included in the line description or attached to the purchase order in other ways. The notes required here are purely for internal correspondence between staff, managers and accounts and I don't currently see the need for them to be printed on the purchase order.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
