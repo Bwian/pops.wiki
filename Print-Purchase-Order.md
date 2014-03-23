@@ -7,9 +7,13 @@ Related User Stories:
 * [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF)
 
 #### Conversation
-When a Purchase Order is at status Approved, a Print button is activated on the orders screen, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))
+When a Purchase Order is at status Approved or Processed, a Print button is activated on the orders screen, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))
 
 Implementation will probably consist of displaying the PDF and using the browser or PDF reader print dialog. 
+
+#### Questions
+1. _Are there situations where printing a Draft or Submitted order is needed?  If so, should the printed order be identified differently?_ Answer here ...
+2. _Should there be a warning before printing a Processed order?  Draft?  Submitted?_ Answer here ...
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
