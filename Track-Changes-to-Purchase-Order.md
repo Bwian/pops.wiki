@@ -16,7 +16,7 @@ Changes to Draft purchase orders are not tracked.  Changes of status from Submit
 
 #### Questions
 1. _Should we physically delete purchase orders or just flag them as logically deleted (e.g. set status to X)?_  See discussion under [Delete Purchase Order](../wiki/Delete-Purchase-Order).
-2. _If the purchase order is set back to Draft by the Approver, do subsequent changes by the Creator to the Draft need to be tracked?_  Answer here ...
+2. _If the purchase order is set back to Draft by the Approver, do subsequent changes by the Creator to the Draft need to be tracked?_  I would like to be able to follow the trail from Creator to Approver back to Creator and through to closure. The primary need is to track changes following approval which will be possible and allowed by accounts staff but needs to be monitored. It is not such a high priority to track changes made prior to approval.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
