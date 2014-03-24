@@ -11,7 +11,7 @@ When a Purchase Order is at status Approved or Processed, a Print button is acti
 
 Implementation will probably consist of displaying the PDF and using the browser or PDF reader print dialog. 
 
-Original purchase order example can be found [here.](https://github.com/Bwian/pops/blob/master/docs/Purchase%20Order%20Requisition.pdf)
+Original purchase order example can be found [here.](https://github.com/Bwian/pops/blob/master/docs/Purchase%20Order%20Requisition.pdf?raw=true)
 
 #### Questions
 1. _Are there situations where printing a Draft or Submitted order is needed?  If so, should the printed order be identified differently?_ Answer here ...
