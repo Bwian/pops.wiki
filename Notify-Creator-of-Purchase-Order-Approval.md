@@ -10,7 +10,7 @@ Related User Stories:
 When a purchase order is approved a PDF copy of it is emailed to the creator.  If the creator doesn't have an email address, the approver is notified by an error message.
 
 #### Questions
-1. _Does the approver need to customise the email before it is sent?_  Answer here ...
+1. _Does the approver need to customise the email before it is sent?_  No
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
