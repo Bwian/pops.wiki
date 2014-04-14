@@ -15,7 +15,7 @@ Format of the PDF to be agreed and a sample attached to this user story.
 6. _Do we need to be able to handle multiple pages?  If so, what goes in the footer for the interim pages?_ probably not. Try it and see. 
 7. _What do you want to do about delivery instructions?_. Multi-line delivery address in PO
 8. _Do you want to get rid of the alternating background colours for the line items in my original example?_ Yes
-9. _Colours or grey-scale?_ yes
+9. _Colours or grey-scale?_ grey scale
 GST on or off for creators and approvers.  Maybe restrictions on others. 
 Ability to print draft POs 
 #### Confirmation
