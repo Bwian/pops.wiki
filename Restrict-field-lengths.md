@@ -1,5 +1,5 @@
 #### Card
-**As an administrator I want to limit the length of some fields to match the requirements of MYOB Exo **
+**As an administrator I want to limit the length of some fields to match the requirements of MYOB Exo**
 
 This user story is implemented under [this issue.](../issues/x)
 
