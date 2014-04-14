@@ -7,9 +7,9 @@ Related User Stories:
 * [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF)
 
 #### Conversation
-When a Purchase Order is at status Approved or Processed, a Print button is activated on the orders screen, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))
+The orders screen should contain a Print button, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))  Draft or Submitted orders should indicate that the order has not been approved (perhaps by a watermark?) and the approver's name should not be displayed.
 
-Implementation will probably consist of displaying the PDF and using the browser or PDF reader print dialog. 
+Implementation consists of displaying the PDF and using the browser or PDF reader print dialog. 
 
 Original purchase order example can be found [here.](https://github.com/Bwian/pops/blob/master/docs/Purchase%20Order%20Requisition.pdf?raw=true)
 
