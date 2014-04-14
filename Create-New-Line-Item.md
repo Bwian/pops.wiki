@@ -24,6 +24,10 @@ The default tax rate is determined by the following hierarchy.  (see also [this 
 
 Program and account should default to last entered values.
 
+Unless the user has processing permissions, the GST drop down list should be limited to two options - GST (32) and Non-GST (34).
+
+The dropdown lists for Programs and Accounts are populated from the full table unless user-specific filters are applied.  There should be switch next to the dropdown lists which toggle the use of the filters.
+
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
 
 #### Confirmation
