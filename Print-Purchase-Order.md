@@ -14,8 +14,8 @@ Implementation will probably consist of displaying the PDF and using the browser
 Original purchase order example can be found [here.](https://github.com/Bwian/pops/blob/master/docs/Purchase%20Order%20Requisition.pdf?raw=true)
 
 #### Questions
-1. _Are there situations where printing a Draft or Submitted order is needed?  If so, should the printed order be identified differently?_ Answer here ...
-2. _Should there be a warning before printing a Processed order?  Draft?  Submitted?_ Answer here ...
+1. _Are there situations where printing a Draft or Submitted order is needed?  If so, should the printed order be identified differently?_ Yes - indicate the PO is unapproved - watermark?
+2. _Should there be a warning before printing a Processed order?  Draft?  Submitted?_ 
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
