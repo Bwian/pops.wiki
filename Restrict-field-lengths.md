@@ -1,0 +1,15 @@
+#### Card
+**As an administrator I want to limit the length of some fields to match the requirements of MYOB Exo **
+
+This user story is implemented under [this issue.](../issues/x)
+
+#### Conversation
+Field size restrictions on the Orders form:
+* 
+
+Field size restrictions on the Items form:
+* description - 30 characters
+* 
+
+#### Confirmation
+Replace this text with descriptions of workflows for testing
