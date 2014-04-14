@@ -1,7 +1,7 @@
 #### Card
 **As an administrator I want to limit the length of some fields to match the requirements of MYOB Exo**
 
-This user story is implemented under [this issue.](../issues/x)
+This user story is implemented under [this issue.](../issues/63)
 
 #### Conversation
 Field size restrictions on the Orders form:
