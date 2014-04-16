@@ -7,6 +7,7 @@ This user story is implemented under [this issue.](../issues/63)
 Field size restrictions on the Orders form:
 * invoice_no - 20 characters
 * reference - 20 characters
+* supplier_name - 70 characters
 
 Field size restrictions on the Items form:
 * description - 40 characters
