@@ -9,7 +9,7 @@ Option 3 is the preferred solution, at least until a [SQL Server adaptor](https:
 Data from the following MYOB Exo tables will be needed.  Follow the links to the associated user stories for more details:
 * **CR_ACCS** contains supplier information which is stored in the [Suppliers table](./Suppliers-Table).
 * **BRANCHES** contains program codes and descriptions which are stored in the [Programs table](./Programs-Table).
-* **GL_ACCS** contains general leger codes and descriptions which are store in the [Accounts table](./Accounts-Table).
+* **GL_ACCS** contains general leger codes and descriptions which are stored in the [Accounts table](./Accounts-Table).
 * **TAX_RATES** contains tax rate information which is stored in the [TaxRates table](./TaxRates-Table).
 * **CREDIT_STATUSES** contains payment date information which is stored in the [CreditStatuses table](./CreditStatuses-Table)
 
