@@ -27,6 +27,8 @@ The purchase order consists of the following information:
 * Process date/time
 * Status - _Draft_ when first created
 
+The supplier name field is only displayed if the MISC PURCHASES account (id = 0) is selected.
+
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "orders"_.
 ##### Line item
 
