@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/47)
 
 #### Conversation
-Purchase order examples can be found [here](../pops/blob/master/docs): [single page](https://github.com/Bwian/pops/blob/master/docs/PO-single.pdf?raw=true) and [multiple page](https://github.com/Bwian/pops/blob/master/docs/PO-multi.pdf?raw=true).
+Purchase order examples can be found [here](../blob/master/docs): [single page](https://github.com/Bwian/pops/blob/master/docs/PO-single.pdf?raw=true) and [multiple page](https://github.com/Bwian/pops/blob/master/docs/PO-multi.pdf?raw=true).
 
 #### Questions
 1. _I presume you don’t need Contract Number and would just include it in the item description if necessary?_ No. Include reference number instead
