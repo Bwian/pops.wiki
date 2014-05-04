@@ -9,12 +9,13 @@ Related User Stories:
 * [Create New Purchase Order](../wiki/Create-New-Purchase-Order)
 
 #### Conversation
-The primary purpose of the data is for display in a dropdown list to calculate the payment date when creating a purchase order.  A function to display a list of credit statuses should also be supplied. 
+The primary purpose of the data is for display in a dropdown list to calculate the payment date when creating a purchase order.  Functions to edit and display a list of credit statuses should also be supplied. 
 
 The following columns are required (the corresponding CREDIT_STATUSES column names are in upper case):
 * id (STATUSNO)
 * name (STATUSDESC)
 * factor (CREDIT_FACTOR)
+* status (A-ctive, D-eleted, N-ew)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/credit_statuses.csv)
 
