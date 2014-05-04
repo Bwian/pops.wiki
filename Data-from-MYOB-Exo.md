@@ -13,5 +13,5 @@ Data from the following MYOB Exo tables will be needed.  Follow the links to the
 * **TAX_RATES** contains tax rate information which is stored in the [TaxRates table](./TaxRates-Table).
 * **CREDIT_STATUSES** contains payment date information which is stored in the [CreditStatuses table](./CreditStatuses-Table)
 
-The tables should only be updated by refresh from the MYOB database.  Changes to individual records and addition of new ones should not be allowed although the ability to delete may be required if associated records in the MYOB database are deleted. (see [Refresh Lookup Tables](./Refresh-Lookup-Tables)) 
+New records can only be added by importing records from the MYOB tables. New records are set to status 'N' (new).  Existing records are not updated.  Updated records are set to status 'A' (active).  Records may be logically deleted by setting status to 'D' (deleted). (see [Refresh Lookup Tables](./Refresh-Lookup-Tables)) 
     
