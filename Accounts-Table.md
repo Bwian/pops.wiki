@@ -13,10 +13,9 @@ The following columns are required (the corresponding GL_ACCS column names are i
 * id (ACCNO)
 * name (NAME)
 * tax_rate_id (TAXSTATUS) 
+* status (A-ctive, D-eleted, N-ew)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/accounts.csv)
-
-Only records with ACCNO in the range 1000-1999 and 4000-4999 should be displayed.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
