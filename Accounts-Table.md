@@ -7,7 +7,7 @@ Related User Stories:
 * [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
 
 #### Conversation
-The primary purpose of the data is for display in a dropdown list to select an account code when creating a purchase order line item.  A function to display a list of account codes should also be supplied.
+The primary purpose of the data is for display in a dropdown list to select an account code when creating a purchase order line item.  A function to edit and display a list of account codes should also be supplied.
 
 The following columns are required (the corresponding GL_ACCS column names are in upper case):
 * id (ACCNO)
