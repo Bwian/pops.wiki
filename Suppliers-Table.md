@@ -7,7 +7,7 @@ Related User Stories:
 * [Data from MYOB Exo](../wiki/Data-from-MYOB-Exo)
 
 #### Conversation
-The primary purpose of the data is for display in a dropdown list to select a supplier when creating a purchase order.  A function to display a list of suppliers should also be supplied.
+The primary purpose of the data is for display in a dropdown list to select a supplier when creating a purchase order.  Functions to edit and display a list of suppliers should also be supplied.
 
 The following columns are required (the corresponding CR_ACCS column names are in upper case):
 * id (ACCNO)
@@ -19,6 +19,7 @@ The following columns are required (the corresponding CR_ACCS column names are i
 * fax (FAX)
 * email (EMAIL)
 * tax_rate_id (TAXSTATUS)
+* status (A-ctive, D-eleted, N-ew)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/suppliers.csv)
 
