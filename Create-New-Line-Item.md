@@ -26,7 +26,7 @@ Program and account should default to last entered values.
 
 Unless the user has Processing permissions, the GST drop down list should be limited to two options - GST (32) and Non-GST (34).
 
-The dropdown lists for Programs and Accounts are populated from the full table unless user-specific filters are applied.  There should be a switch next to the dropdown lists which toggle the use of the filters.  Currently selected program or account should be automatically added to filtered lists if necessary. 
+The dropdown lists for Programs and Accounts are populated from the full table unless user-specific filters are applied.  The filters should default to 100- for programs and 6000- for accounts if not set.  There should be a switch next to the dropdown lists which toggle the use of the filters.    Currently selected program or account should be automatically added to filtered lists if necessary. 
 
 The table creation script can be found in the [schema creation script](../blob/master/db/schema.rb) under _create table "items"_.
 
