@@ -7,9 +7,7 @@ Related User Stories:
 * [Data from MYOB Exo](./Data-from-MYOB-Exo) 
 
 #### Conversation
-Administrator controlled functions should refresh data in the POPS tables which contain information from the MYOB database.  Refresh should be done by scanning the relevant MYOB table and updating existing or inserting new records in the associated POPS table. 
-
-Note restrictions on records to be extracted for the [Accounts Table](./Accounts-Table)
+Administrator controlled functions should refresh data in the POPS tables which contain information from the MYOB database.  Refresh should be done by scanning the relevant MYOB table and inserting new records into the associated POPS table.  New records should be inserted with status 'N' (new).  Existing records should not be updated.   
 
 #### Questions
 1. _Is information often deleted from the associated MYOB tables?_  Creditors are not deleted but maybe once a year we might move all historical data to a new cost centre or account code and delete or rename the old code.
