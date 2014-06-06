@@ -7,10 +7,7 @@ Related User Stories:
 * [Track Changes to Purchase Order](../wiki/Track-Changes-to-Purchase-Order)
 
 #### Conversation
-Audit records are displayed by selecting Tracking from the Admin drop-down or pressing the Tracking button on the order form.  More work to be done on this - it will depend on whether we physically or logically delete order records.
-
-#### Questions
-1. _This is the question?_  Answer here ...
+Audit records are stored in the notes table and are displayed automatically at the bottom of the Order form.  A separate search function will be required, primarily to display notes attached to deleted Ordrrs. 
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
