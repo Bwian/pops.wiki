@@ -19,6 +19,7 @@ The following columns are required (the corresponding CR_ACCS column names are i
 * fax (FAX)
 * email (EMAIL)
 * tax_rate_id (TAXSTATUS)
+* payment_term_id  (CREDITSTATUS)
 * status (A-ctive, D-eleted, N-ew)
 
 Sample data may be found [here.](../blob/master/db/MYOB%20data/suppliers.csv)
