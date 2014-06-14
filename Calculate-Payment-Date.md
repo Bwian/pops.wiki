@@ -1,7 +1,7 @@
 #### Card
 **As a user I want the payment date calculated automatically so that invoices are paid at the correct time**
 
-This user story is implemented under [this issue.](../issues/x)
+This user story is implemented under [this issue.](../issues/25)
 
 Related User Stories:
 * [User Story](../wiki/User-Story) - remove if not needed 
