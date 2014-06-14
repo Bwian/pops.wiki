@@ -9,7 +9,7 @@ Related User Stories:
 * [Create New Purchase Order](../wiki/Create-New-Purchase-Order)
 
 #### Conversation
-The primary purpose of the data is for display in a dropdown list to calculate the payment date when creating a purchase order.  Functions to edit and display a list of credit statuses should also be supplied. 
+PaymentTerm.id is stored as a foreign key against the Supplier and used to set the payment date when creating a purchase order.  The initial data for the payment_terms table and Supplier.payment_term_id is supplied from Exo.  Functions to edit and display a list of credit statuses should also be supplied. 
 
 The following columns are required (the corresponding CREDIT_STATUSES column names are in upper case):
 * id (STATUSNO)
