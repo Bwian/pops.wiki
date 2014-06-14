@@ -11,7 +11,7 @@ Data from the following MYOB Exo tables will be needed.  Follow the links to the
 * **BRANCHES** contains program codes and descriptions which are stored in the [Programs table](./Programs-Table).
 * **GL_ACCS** contains general leger codes and descriptions which are stored in the [Accounts table](./Accounts-Table).
 * **TAX_RATES** contains tax rate information which is stored in the [TaxRates table](./TaxRates-Table).
-* **CREDIT_STATUSES** contains payment date information which is stored in the [CreditStatuses table](./CreditStatuses-Table)
+* **CREDIT_STATUSES** contains payment date information which is stored in the [PaymentTerms table](./PaymentTerms-Table)
 
 New records can only be added by importing records from the MYOB tables. New records are set to status 'N' (new).  Existing records are not updated.  Updated records are set to status 'A' (active).  Records may be logically deleted by setting status to 'D' (deleted). (see [Refresh Lookup Tables](./Refresh-Lookup-Tables)) 
     
