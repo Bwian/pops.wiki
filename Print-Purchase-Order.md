@@ -7,7 +7,7 @@ Related User Stories:
 * [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF)
 
 #### Conversation
-The orders screen should contain a Print button, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))  Draft or Submitted orders should indicate that the order has not been approved (perhaps by a watermark?) and the approver's name should not be displayed.
+The orders screen should contain a Print button, allowing the approver or creator the opportunity to print the corresponding PDF. (see [Create Purchase Order PDF](../wiki/Create-Purchase-Order-PDF))  Draft or Submitted orders should indicate that the order has not been approved with a watermark reading "Unauthorised" and the approver's name should not be displayed.
 
 Implementation consists of displaying the PDF and using the browser or PDF reader print dialog. 
 
