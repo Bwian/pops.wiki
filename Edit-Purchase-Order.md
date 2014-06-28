@@ -15,7 +15,9 @@ POs are edited on the same form as they are [created](Create-New-Purchase-Order)
 * _Processor_ - Can only change POs which have been Approved  
 * A _processed_ record cannot be edited.
 
-Changing the dollar value of an Approved order should force the order to be reapproved but details are still to be tied down. See discussion [here](../issues/43).
+Changing the dollar value of an Approved order should force the order to be reapproved if the final value is more than 10% greater than the approved value. See discussion [here](../issues/43).
+
+To prevent the processor changing the approver, the approver dropdown should be disabled if the order has been approved.
 
 #### Questions
 1. _Will a manager need to be able to set the status back to Draft to return the PO to the originating user?_  Yes. This would also need to be flagged as returned in case the user thinks it is something else and allow for a notes section to say why the manager returned it.
