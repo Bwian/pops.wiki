@@ -8,6 +8,7 @@ This user story is implemented under two issues:
 
 Related User Stories:
 * [Create New Line Item](../wiki/Create-New-Line-Item)
+* [Standard Delivery Addresses](../wiki/Standard-Delivery-Addresses)
 
 #### Conversation
 The purchase order consists of the following information:
@@ -25,6 +26,7 @@ The purchase order consists of the following information:
 * Approval date/time
 * Processor
 * Process date/time
+* Delivery address
 * Status - _Draft_ when first created
 
 The supplier name field is only displayed if the MISC PURCHASES account (id = 0) is selected.
