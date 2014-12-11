@@ -1,7 +1,7 @@
 #### Card
 **As an administrator I want to use Microsoft Active Directory for authenticating users so that users do not need to separately log in to POPS**
 
-This user story is implemented under [this issue](../issues/40) [and this one.](../issues/98)
+This user story is implemented under [this issue](../issues/40) and [this one.](../issues/98)
 
 Related User Stories:
 * [Authentication](../wiki/Authentication)
