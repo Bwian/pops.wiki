@@ -11,6 +11,7 @@ When a purchase order is approved a PDF copy of it is emailed to the creator.  I
 
 #### Questions
 1. _Does the approver need to customise the email before it is sent?_  No
+2. _Should the email still be created if the Creator and Approver is the same person?_  Yes. It could still be useful for forwarding to a supplier.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
