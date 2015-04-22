@@ -1,16 +1,11 @@
 #### Card
-**As a <role> I want <goal/desire> so that <benefit>**
-
-This user story is implemented under [this issue.](../issues/x)
+**As a [TBR administrator](./Actors-for-User-Stories) I want to create TBR reports so that phone and data usage can be monitored**
 
 Related User Stories:
-* [User Story](../wiki/User-Story) - remove if not needed 
+* [Telstra Bill Reporting](../wiki/Telstra-Bill-Reporting)
 
 #### Conversation
-Replace this text with implementation notes 
-
-#### Questions
-1. _This is the question?_  Answer here ...
+This requires a simple form to allow selection and upload of the Telstra billing.  Once uploaded, the file should be processed in the background using the [tbr gem](../../../tbr) functionality and the user redirected to a form which displays the latest TBR logfile.  This form should automatically refresh every 5 seconds to display new log entries. 
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
