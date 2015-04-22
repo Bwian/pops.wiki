@@ -2,5 +2,7 @@ The Telstra Billing Report (TBR) functionality facilitates parsing of monthly bi
 
 There are three main functional areas:
 * [Creation and storage of reports](./Creation-and-storage-of-TBR-reports) - uses the tbr gem to parse the files and create PDF reports
-* [Search and display reports]() - allows browser access to previously created reports
+* [Search and display reports](./Search-and-Display-TBR-Reports) - allows browser access to previously created reports
 * [Maintain service information](./Maintain-TBR-service-information) - maintains a database of information about the telephone services
+
+Access restrictions are documented in the [TBR Authorisation](./TBR-Authorisation) story.
