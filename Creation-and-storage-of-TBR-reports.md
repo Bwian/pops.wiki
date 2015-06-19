@@ -5,7 +5,11 @@ Related User Stories:
 * [Telstra Bill Reporting](../wiki/Telstra-Bill-Reporting)
 
 #### Conversation
-This requires a simple form to allow selection and upload of the Telstra billing.  Once uploaded, the file should be processed in the background using the [tbr gem](../../../tbr) functionality and the user redirected to a form which displays the latest TBR logfile.  This form should automatically refresh every few seconds to display new log entries. 
+This requires a simple form to allow selection and upload of the Telstra billing.  Once uploaded, the file should be processed in the background using the [tbr gem](../../../tbr) functionality and the user redirected to a form which displays the latest TBR logfile.  This form should automatically refresh every few seconds to display new log entries.
+
+The log display form should also be separately accessible and allow the viewing of logs from previous processing sessions. 
+
+The root of the directory structure should be set from a configuration variable.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
