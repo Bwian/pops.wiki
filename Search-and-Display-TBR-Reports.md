@@ -14,11 +14,12 @@ The [tbr gem](../../tbr) produces PDF reports in the following directory structu
        +- details           detailed report for each service
        Service Totals.pdf   one line per service
 
-TBR users should have access to current and previous summaries and detailed reports as follows:
-* Administrator should have access to the overall summary and all detailed reports.
-* Users (usually program managers) should have access to summary and detail reports for services for which they are responsible.
+The reports form displays dropdown lists to allow selection of:
+* **the year** - default to most recent
+* **the month** - populated depending on the year, defaulting to most recent
+* **service reports for selected month** - summary as the first line followed by detail reports.  If user is a TBR Administrator, the overall summary and all reports are included.  If the user is a TBR Manager, the summary for that manager and only associated reports are included.
 
-All users should be presented with a list of available directories and the reports available to them.  These reports should be viewable and printable within the browser.
+Display selected PDF report when submit button pressed or perhaps when report dropdown changes.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
