@@ -12,5 +12,11 @@ This requires two new columns in the users table:
 billing files, the maintenance of the services table, and access to the overall summary and all detail reports.
 * **tbr_manager** - enables access to summaries for services managed by this user and detailed reports for all associated services.
 
+A new TBR menu item will be displayed on the navigation bar.  TBR Admin access will display the following options:
+* **Process** - upload bill file and create reports
+* **Logs** - display logs from processing function
+* **Services** - maintain the table containing TBR service descriptions
+* **Reports** - display appropriate reports
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
