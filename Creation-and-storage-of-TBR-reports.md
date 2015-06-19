@@ -1,6 +1,8 @@
 #### Card
 **As a [TBR administrator](./Actors-for-User-Stories) I want to create TBR reports so that phone and data usage can be monitored**
 
+This user story is implemented under [this issue.](../issues/125)
+
 Related User Stories:
 * [Telstra Bill Reporting](../wiki/Telstra-Bill-Reporting)
 
