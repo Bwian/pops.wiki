@@ -15,6 +15,7 @@ The links below point to high-level users stories.  These stories may contain fu
 * [Approval for Processing](./Approval-for-Processing)
 * [Processing](./Processing)
 * [Data from MYOB Exo](./Data-from-MYOB-Exo)
+* [Telstra Bill Reporting](./Telstra-Bill-Reporting)
 
 Original specifications include:
 * [Brief specifications document](https://github.com/Bwian/pops/blob/master/docs/Purchase%20Order%20System%20Specifications.pdf?raw=true)
