@@ -17,7 +17,7 @@ The [tbr gem](../../tbr) produces PDF reports in the following directory structu
 The reports form displays dropdown lists to allow selection of:
 * **the year** - default to most recent
 * **the month** - populated depending on the year, defaulting to most recent
-* **service reports for selected month** - summary as the first line followed by detail reports.  If user is a TBR Administrator, the overall summary and all reports are included.  If the user is a TBR Manager, the summary for that manager and only associated reports are included.
+* **service reports for selected month** - summary as the first line followed by detail reports.  If user is a TBR Administrator, the overall summary and all reports are included.  If the user is a TBR Manager, the summary for that manager and only associated reports are included.  Include email option in dropdown for TBR Administrator.  When selected, summary reports will be emailed to all managers and "unassigned" to TBR Administrator. 
 
 Display selected PDF report when submit button pressed or perhaps when report dropdown changes.
 
