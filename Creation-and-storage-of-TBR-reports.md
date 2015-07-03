@@ -11,7 +11,7 @@ This requires a simple form to allow selection and upload of the Telstra billing
 
 The log display form should also be separately accessible and allow the viewing of logs from previous processing sessions. 
 
-The root of the directory structure should be set from a configuration variable.
+The root of the directory structure should be set from a configuration variable. tbr_root determines root directory for storing reports.  tbr_log determines directory for tbr.log.  Both default /tmp/tbr. 
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
