@@ -13,6 +13,7 @@ The [tbr gem](../../tbr) produces PDF reports in the following directory structu
        +- summaries         summaries for each management group
        +- details           detailed report for each service
        Service Totals.pdf   one line per service
+       Cost Centres.pdf     one line per cost centre
 
 The reports form displays dropdown lists to allow selection of:
 * **the year and month** - default to most recent
