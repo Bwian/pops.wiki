@@ -12,7 +12,7 @@ Related User Stories:
 #### Conversation
 To enforce the use of purchase orders, a receipting step is needed between the approval and processing steps. This will confirm that goods or services have been received before payments are processed.  The workflow should be as follows:
   1. After the order has been [approved](../wiki/Approval), a Receive button will appear on the orders form.
-  2. All unreceived items along with the outstanding amount and a checkbox will be displayed.  The checkboxes will default to checked.  Previous _receipt_ records will also be displayed for information purposes.
+  2. All unreceived items along with the outstanding amounts and a checkbox for each item will be displayed.  The checkboxes will default to checked.  Previous _receipt_ records will also be displayed for information purposes.
   3. Allow the user to change the setting of the checkboxes and reduce the amount for an item.
   4. Allow the user to enter a comment.
   5. On pressing the OK button, POPS will: write a _receipts_ record for each checked item; write a _notes_ record to audit the action, including any user-supplied comment; and set the order status to Received.
