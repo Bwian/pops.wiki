@@ -1,6 +1,7 @@
 #### Card
-**As a general user I want to flag purchase orders as Received so that they may be processed.**
-**As an administrator I need a receipting step between the [approval](../wiki/Approval) and [processing](../wiki/Processing) steps to enforce the use of purchase orders.**   
+**As an administrator I need a receipting step between the [approval](../wiki/Approval) and [processing](../wiki/Processing) steps to enforce the use of purchase orders.** 
+
+**As a general user I want to flag purchase orders as Received so that they may be processed.**  
 
 This user story is implemented under [this issue.](../issues/136)
 
