@@ -12,7 +12,7 @@ The links below point to high-level users stories.  These stories may contain fu
 * [List Purchase Orders](./List-Purchase-Orders)
 * [Create New Purchase Order](./Create-New-Purchase-Order)
 * [Submitting for Approval](./Submitting-for-Approval)
-* [Approval for Processing](./Approval-for-Processing)
+* [Approval](./Approval)
 * [Processing](./Processing)
 * [Data from MYOB Exo](./Data-from-MYOB-Exo)
 * [Telstra Bill Reporting](./Telstra-Bill-Reporting)
