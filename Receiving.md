@@ -19,5 +19,9 @@ To enforce the use of purchase orders, a receipting step is needed between the a
 
 The order is now ready to be [Processed](../wiki/Processing).  [Blanket Purchase Orders](../wiki/Blanket-Purchase-Orders) will work the same way except that the [processing](../wiki/Processing) step will be automatic. 
 
+Restrictions on changes to purchase orders with a status of Received include:
+* Only an Approver or Processor can set an order back to Approved.  Any active _receipts_ records will be deleted.
+* Only a Processor can add new items to an order
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
