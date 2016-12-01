@@ -23,5 +23,7 @@ Restrictions on changes to purchase orders with a status of Received include:
 * Only an Approver or Processor can set an order back to Approved.  Any active _receipts_ records will be deleted.
 * Only a Processor can add new items to an order
 
+The person who approved the order cannot receive it.
+
 #### Confirmation
 Replace this text with descriptions of workflows for testing
