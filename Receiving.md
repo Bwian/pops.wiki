@@ -11,7 +11,7 @@ Related User Stories:
 
 #### Conversation
 To enforce the use of purchase orders, a receipting step is needed between the approval and processing steps. This will confirm that goods or services have been received before payments are processed.  The workflow should be as follows:
-  1. After the order has been [approved](../wiki/Approval), a Receive button will appear on the orders form.
+  1. After the order has been [approved](../wiki/Approval), a Receive button will appear on the orders form unless the current user approved the order.
   2. All unreceived items along with the outstanding amounts in text boxes will be displayed. Previous _receipt_ records will also be displayed for information purposes.
   3. Allow the user to reduce or remove the amount for an item.
   4. Allow the user to enter a comment.
@@ -22,8 +22,6 @@ The order is now ready to be [Processed](../wiki/Processing).  [Blanket Purchase
 Restrictions on changes to purchase orders with a status of Received include:
 * Only an Approver or Processor can set an order back to Approved.  Any active _receipts_ records will be deleted.
 * Only a Processor can add new items to an order
-
-The person who approved the order cannot receive it.
 
 #### Confirmation
 Replace this text with descriptions of workflows for testing
