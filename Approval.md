@@ -4,7 +4,7 @@
 This user story is implemented under [this issue.](../issues/10)
 
 #### Conversation
-The _approver_ opens Submitted POs, modifies them if necessary, and sets the status to Approved.
+The _approver_ opens Submitted POs, modifies them if necessary, and sets the status to Approved.  If the approvers approval_limit column is populated, the PO total must not exceed approval_limit.
 
 #### Questions
 1. _How should the user be notified that the PO has been approved?_  An individual email for each approval would be best in this case. Maybe it could attach the approved purchase order for printing or emailing?
